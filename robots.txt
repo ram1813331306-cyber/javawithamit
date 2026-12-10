@@ -1,0 +1,5 @@
+# GitHub Pages deployment for the Code Tapasya repository.
+User-agent: *
+Allow: /
+
+Sitemap: https://xyzcoderr.github.io/code-tapasya/sitemap.xml
