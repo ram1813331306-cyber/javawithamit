@@ -1,5 +1,5 @@
-# GitHub Pages deployment for the Code Tapasya repository.
+# GitHub Pages deployment for the JavaWithAmit participant website.
 User-agent: *
 Allow: /
 
-Sitemap: https://xyzcoderr.github.io/code-tapasya/sitemap.xml
+Sitemap: https://ram1813331306-cyber.github.io/javawithamit/sitemap.xml

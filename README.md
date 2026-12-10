@@ -1,95 +1,140 @@
-# JavaWithAmit – 100 Days of Java Logic Building
+# JavaWithAmit — 100 Days of Java
 
-A responsive static participant website for **Shubh Gupta's** 100 Days of Java — Logic Building Challenge through **Code Tapasya**, mentored by **Amit Kumar Ghosh Sir**.
+Static participant website for **Shubh Gupta's** 100 Days of Java — Logic Building Challenge through **Code Tapasya**, mentored by **Amit Kumar Ghosh Sir**.
 
-This website is a personal learning journey and is not the official Code Tapasya platform. The official challenge repository is [XYZcoderr/code-tapasya](https://github.com/XYZcoderr/code-tapasya).
+This is a personal learning journey, not the official Code Tapasya platform. The official challenge repository remains [XYZcoderr/code-tapasya](https://github.com/XYZcoderr/code-tapasya).
 
 ## Files
 
-- `index.html` — semantic page structure, SEO metadata, Open Graph tags, JSON-LD, and crawlable challenge content
-- `style.css` — responsive dark navy theme, cyan links, yellow accents, glass cards, and animations
-- `script.js` — challenge data, calendar tracker, dashboard, 200 problem cards, localStorage, search/filter, sharing, and copy buttons
-- `assets/java-with-amit-og.svg` — local Open Graph image
-- `robots.txt` — crawler instructions
-- `sitemap.xml` — sitemap for search engines
+- `index.html` — main website, SEO metadata, profile section, and semantic content
+- `style.css` — dark navy, cyan, and yellow responsive theme
+- `challenge-data.js` — the published challenge source of truth
+- `script.js` — read-only dashboard, calendar, search/filter, pagination, sharing, and copy buttons
+- `generate-day-pages.js` — generates static pages for published challenge days
+- `day-01.html` through `day-10.html` — static, crawlable completed-day pages
+- `assets/favicon.svg` — favicon
+- `assets/shubh-gupta-profile.svg` — profile illustration placeholder
+- `assets/java-with-amit-og.svg` — editable 1200×630 social image source
+- `assets/java-with-amit-og.png` — 1200×630 social sharing image
+- `robots.txt` and `sitemap.xml` — crawler configuration
 
-## Run locally
+## Published challenge data
 
-Open `index.html` directly in a browser, or serve the folder with a local static server:
+Edit `challenge-data.js`, not `script.js`, to update challenge progress.
 
-```powershell
-python -m http.server 8000
+The `entries` array contains 100 days. Each day uses `solvedProblems`:
+
+- `0` — upcoming
+- `1` — partially completed
+- `2` — completed
+
+The dashboard, calendar, journal, next challenge, and streak are calculated automatically from these values. Visitors cannot edit or reset published progress.
+
+## Publish two problems for a day
+
+Add a verified override in `dailyOverrides` inside `challenge-data.js`:
+
+```javascript
+11: {
+  solvedProblems: 0,
+  problems: [
+    {
+      number: 21,
+      title: "Verified title",
+      statement: "Verified problem statement.",
+      approach: "Verified explanation of my approach.",
+      sourceCode: "public class Solution { /* verified Java code */ }",
+      input: "Verified input",
+      output: "Verified output",
+      difficulty: "Easy",
+      timeComplexity: "O(n)",
+      spaceComplexity: "O(1)",
+      learned: "Verified learning takeaway.",
+      topic: "Arrays",
+      githubUrl: "https://github.com/...",
+      linkedinUrl: "https://www.linkedin.com/posts/...",
+      officialUrl: "https://...",
+      solutionPublished: true
+    },
+    {
+      number: 22,
+      title: "Verified title",
+      statement: "Verified problem statement.",
+      approach: "Verified explanation of my approach.",
+      sourceCode: "public class Solution { /* verified Java code */ }",
+      input: "Verified input",
+      output: "Verified output",
+      difficulty: "Medium",
+      timeComplexity: "O(n)",
+      spaceComplexity: "O(n)",
+      learned: "Verified learning takeaway.",
+      topic: "Strings",
+      githubUrl: "https://github.com/...",
+      linkedinUrl: "https://www.linkedin.com/posts/...",
+      officialUrl: "https://...",
+      solutionPublished: true
+    }
+  ]
+}
 ```
 
-Then visit `http://localhost:8000`.
+Only add verified information. Empty fields and unavailable links remain hidden. Set `solutionPublished` to `true` only when the Java source code is verified and ready to publish.
+
+## Update progress
+
+Change `solvedProblems` for the relevant day:
+
+- Set `2` after both problems are solved.
+- Set `1` for a partially completed day.
+- Keep `0` for upcoming days.
+
+The website automatically calculates:
+
+- Completed days
+- Problems solved
+- Remaining problems
+- Completion percentage
+- Consecutive coding streak
+- Next challenge day
+
+## Generate static day pages
+
+Run:
+
+```powershell
+node generate-day-pages.js
+```
+
+This generates static pages only for days with `solvedProblems > 0`, updates `sitemap.xml`, and creates internal previous/next links. Upcoming days do not receive empty pages.
 
 ## Deploy to GitHub Pages
 
-1. Push this folder to a GitHub repository.
-2. In repository **Settings → Pages**, select the branch and root folder.
-3. The deployment URL is configured as `https://xyzcoderr.github.io/code-tapasya/`. Update it in `index.html`, `robots.txt`, and `sitemap.xml` if the GitHub Pages URL changes.
+The participant website URL is configured as:
 
-## Add two verified problems for a new day
-
-Edit `dailyProblemOverrides` near the top of `script.js`. Add the day number and both verified problem objects:
-
-```javascript
-const dailyProblemOverrides = {
-  11: {
-    status: "upcoming",
-    problems: [
-      {
-        number: 21,
-        title: "Verified problem title",
-        statement: "Verified problem statement.",
-        approach: "Verified explanation of my approach.",
-        sourceCode: "public class Solution { /* verified Java solution */ }",
-        input: "Verified input",
-        output: "Verified output",
-        difficulty: "Easy",
-        timeComplexity: "O(n)",
-        spaceComplexity: "O(1)",
-        learned: "Verified learning takeaway.",
-        topic: "Arrays",
-        linkedinUrl: "https://www.linkedin.com/posts/...",
-        githubUrl: "https://github.com/.../",
-        officialUrl: "https://..."
-      },
-      {
-        number: 22,
-        title: "Verified problem title",
-        statement: "Verified problem statement.",
-        approach: "Verified explanation of my approach.",
-        sourceCode: "public class Solution { /* verified Java solution */ }",
-        input: "Verified input",
-        output: "Verified output",
-        difficulty: "Medium",
-        timeComplexity: "O(n)",
-        spaceComplexity: "O(n)",
-        learned: "Verified learning takeaway.",
-        topic: "Strings",
-        linkedinUrl: "https://www.linkedin.com/posts/...",
-        githubUrl: "https://github.com/.../",
-        officialUrl: "https://..."
-      }
-    ]
-  }
-};
+```text
+https://ram1813331306-cyber.github.io/javawithamit/
 ```
 
-Only add real, verified problem information. The website hides unavailable fields and links instead of showing fake data.
+To deploy:
 
-The challenge starts with Days 1–10 completed. Day 11 is the next challenge. The tracker uses `upcoming`, `in-progress`, and `completed` statuses. The dashboard automatically calculates days completed, problems solved (`days × 2`), remaining problems, overall progress, and the consecutive completed-day streak.
+1. Commit `index.html`, `style.css`, `script.js`, `challenge-data.js`, static day pages, assets, `robots.txt`, and `sitemap.xml`.
+2. Push the files to the `javawithamit` repository.
+3. In GitHub repository **Settings → Pages**, deploy from the branch and root folder.
+4. Run `node generate-day-pages.js` after challenge data changes.
+5. Commit the regenerated day pages and sitemap.
 
-## Progress storage
+If the GitHub Pages URL changes, update `siteUrl` in `challenge-data.js`, canonical/OG/JSON-LD values in `index.html`, `robots.txt`, and `sitemap.xml`, then regenerate day pages.
 
-Tracker choices are saved in browser `localStorage` under `javaWithAmitProgress`. Clearing browser data or using a different browser/device resets the local tracker to the current 10 completed days. Challenge data remains the source for day status and dashboard values.
+## Profile photo
+
+`assets/shubh-gupta-profile.svg` is a branded placeholder. Replace it with a real photo while keeping the same filename, or update the `img` source in `index.html`. Do not add an unverified personal photo URL.
 
 ## Accessibility and performance
 
-- Semantic landmarks and headings
-- Skip link and visible keyboard focus
-- Accessible labels and live announcements
-- Mobile navigation and reduced-motion support
-- No frameworks or third-party runtime dependencies
-- System font stack and lightweight vanilla JavaScript
+- Read-only published progress
+- 10 daily entries rendered per page
+- Keyboard-accessible navigation and controls
+- Reduced-motion support
+- Safe HTTP URL validation
+- No third-party runtime dependencies
+- GitHub Pages-compatible static files
