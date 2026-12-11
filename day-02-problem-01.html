@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#07111f">
+  <meta name="description" content="Java solution and practice details for The Skywatcher&#39;s Missing Day, Day 2, Problem 1 of JavaWithAmit.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://ram1813331306-cyber.github.io/javawithamit/day-02-problem-01.html">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="The Skywatcher&#39;s Missing Day — Day 2, Problem 1 | JavaWithAmit">
+  <meta property="og:description" content="Java solution and practice details for The Skywatcher&#39;s Missing Day, Day 2, Problem 1 of JavaWithAmit.">
+  <meta property="og:url" content="https://ram1813331306-cyber.github.io/javawithamit/day-02-problem-01.html">
+  <meta property="og:image" content="https://ram1813331306-cyber.github.io/javawithamit/assets/java-with-amit-og.png">
+  <meta property="og:image:alt" content="JavaWithAmit 100 Days of Java challenge">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="The Skywatcher&#39;s Missing Day — Day 2, Problem 1 | JavaWithAmit">
+  <meta name="twitter:description" content="Java solution and practice details for The Skywatcher&#39;s Missing Day, Day 2, Problem 1 of JavaWithAmit.">
+  <meta name="twitter:image" content="https://ram1813331306-cyber.github.io/javawithamit/assets/java-with-amit-og.png">
+  <title>The Skywatcher&#39;s Missing Day — Day 2, Problem 1 | JavaWithAmit | Shubh Gupta</title>
+  <link rel="stylesheet" href="style.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "@id": "https://ram1813331306-cyber.github.io/javawithamit/day-02-problem-01.html#webpage",
+    "url": "https://ram1813331306-cyber.github.io/javawithamit/day-02-problem-01.html",
+    "name": "The Skywatcher's Missing Day — Day 2, Problem 1 | JavaWithAmit",
+    "description": "Java solution and practice details for The Skywatcher's Missing Day, Day 2, Problem 1 of JavaWithAmit.",
+    "inLanguage": "en",
+    "isPartOf": { "@id": "https://ram1813331306-cyber.github.io/javawithamit/#website" },
+    "author": { "@id": "https://ram1813331306-cyber.github.io/javawithamit/#shubh-gupta" }
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header class="site-header scrolled">
+    <nav class="navbar container" aria-label="Primary navigation">
+      <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">&lt;/&gt;</span><span>Java With Amit</span></a>
+      <div class="nav-menu static-menu"><a href="index.html#progress">Progress</a><a href="index.html#journal">Journal</a><a href="index.html#connect">Connect</a></div>
+    </nav>
+  </header>
+  <main id="main-content" class="static-day-page">
+    <div class="container" id="day-2">
+      <p class="eyebrow">Completed challenge · Day 2</p>
+      <h1>The Skywatcher&#39;s Missing Day — Day 2, Problem 1 | JavaWithAmit</h1>
+      <p class="static-day-summary">Problem 1 · <a href="day-02.html">View complete Day 2</a></p>
+      <div class="problem-card-grid" style="grid-template-columns:minmax(0,1fr)">
+
+      <article class="problem-card">
+        <h2>The Skywatcher&#39;s Missing Day</h2>
+        <div class="problem-meta"><span class="meta-badge"><b>Problem ID</b> JAVA100-D002-P01</span><span class="meta-badge"><b>Day</b> 02</span><span class="meta-badge"><b>Topic</b> Multiple Conditions</span><span class="meta-badge"><b>Difficulty</b> Beginner</span><span class="meta-badge"><b>Role</b> Primary</span></div>
+        <p>Original problem statement, constraints and examples: see the official problem link below.</p>
+        <p class="publication-state">Solution published</p>
+        <div class="detail-block"><span>Approach &amp; Logic</span><p>Apply the divisible-by-400 exception and the divisible-by-4 but not 100 rule. (AI-assisted practice reconstruction; not an original historical submission.)</p></div>
+        <div class="code-label">Java source code</div><button class="copy-button" type="button" onclick="navigator.clipboard.writeText(this.nextElementSibling.innerText).then(()=>this.textContent='Copied').catch(()=>this.textContent='Select code to copy')">Copy code</button><pre><code>import java.util.Scanner;
+
+public class Day2q1 {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        int year = sc.nextInt();
+
+        if (year % 400 == 0 || (year % 4 == 0 &amp;&amp; year % 100 != 0)) {
+            System.out.println(&quot;LEAP_YEAR&quot;);
+        } else {
+            System.out.println(&quot;COMMON_YEAR&quot;);
+        }
+
+        sc.close();
+    }
+}
+</code></pre>
+        <div class="code-label">Sample input</div><pre><code>2024</code></pre>
+        <div class="code-label">Sample output</div><pre><code>LEAP_YEAR</code></pre>
+        <p><a href="https://github.com/XYZcoderr/code-tapasya/blob/main/100-days-java-logic-building/challenges/day-002/problem-01-skywatchers-missing-day/1-question.md">Official problem ↗</a></p>
+        <details><summary>Official test cases (12)</summary><div class="detail-block"><p>Test 1 · Passed</p><p>Input</p><pre><code>2024</code></pre><p>Expected output</p><pre><code>LEAP_YEAR</code></pre></div><div class="detail-block"><p>Test 2 · Passed</p><p>Input</p><pre><code>2023</code></pre><p>Expected output</p><pre><code>COMMON_YEAR</code></pre></div><div class="detail-block"><p>Test 3 · Passed</p><p>Input</p><pre><code>1900</code></pre><p>Expected output</p><pre><code>COMMON_YEAR</code></pre></div><div class="detail-block"><p>Test 4 · Passed</p><p>Input</p><pre><code>2000</code></pre><p>Expected output</p><pre><code>LEAP_YEAR</code></pre></div><div class="detail-block"><p>Test 5 · Passed</p><p>Input</p><pre><code>2100</code></pre><p>Expected output</p><pre><code>COMMON_YEAR</code></pre></div><div class="detail-block"><p>Test 6 · Passed</p><p>Input</p><pre><code>2400</code></pre><p>Expected output</p><pre><code>LEAP_YEAR</code></pre></div><div class="detail-block"><p>Test 7 · Passed</p><p>Input</p><pre><code>4</code></pre><p>Expected output</p><pre><code>LEAP_YEAR</code></pre></div><div class="detail-block"><p>Test 8 · Passed</p><p>Input</p><pre><code>1</code></pre><p>Expected output</p><pre><code>COMMON_YEAR</code></pre></div><div class="detail-block"><p>Test 9 · Passed</p><p>Input</p><pre><code>100</code></pre><p>Expected output</p><pre><code>COMMON_YEAR</code></pre></div><div class="detail-block"><p>Test 10 · Passed</p><p>Input</p><pre><code>400</code></pre><p>Expected output</p><pre><code>LEAP_YEAR</code></pre></div><div class="detail-block"><p>Test 11 · Passed</p><p>Input</p><pre><code>9999</code></pre><p>Expected output</p><pre><code>COMMON_YEAR</code></pre></div><div class="detail-block"><p>Test 12 · Passed</p><p>Input</p><pre><code>100000</code></pre><p>Expected output</p><pre><code>LEAP_YEAR</code></pre></div></details>
+        <p>Time: O(1) · Space: O(1)</p>
+        <div class="detail-block"><span>Key Learnings</span><p>Learning objectives: Translate a rule with exceptions into Boolean logic; Use modulo to test divisibility; Combine conditions using AND and OR; Handle century-year exceptions; Explain decision-tree ordering; Design tests for incomplete implementations</p></div>
+        <p><a href="https://github.com/ram1813331306-cyber/javawithamit/blob/main/solutions/Day02/Day2q1.java">GitHub solution ↗</a></p>
+        <div class="problem-links"><a href="day-02-problem-01.html">Open individual problem ↗</a> <button class="share-button" type="button" onclick="navigator.clipboard.writeText('https://ram1813331306-cyber.github.io/javawithamit/day-02-problem-01.html').then(()=>this.textContent='Copied').catch(()=>window.prompt('Copy problem link','https://ram1813331306-cyber.github.io/javawithamit/day-02-problem-01.html'))">Copy problem link</button> <a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fram1813331306-cyber.github.io%2Fjavawithamit%2Fday-02-problem-01.html">Share on LinkedIn ↗</a></div>
+      </article>
+      </div>
+      <nav class="day-pagination" aria-label="Published challenge navigation"><a href="day-01.html" rel="prev">← Day 1</a><a href="day-03.html" rel="next">Day 3 →</a></nav>
+    </div>
+  </main>
+  <footer class="site-footer"><div class="container footer-bottom"><span>© 2026 JavaWithAmit · Shubh Gupta</span><span>#JavaWithAmit</span></div></footer>
+</body>
+</html>

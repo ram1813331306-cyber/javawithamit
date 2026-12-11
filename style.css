@@ -1942,3 +1942,5 @@ svg {
     transform: none;
   }
 }
+
+.problem-meta{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}.meta-badge{display:inline-flex;gap:6px;align-items:center;padding:5px 9px;border:1px solid #64748b;border-radius:7px;font-size:.82rem}.meta-badge b{font-weight:600}.meta-badge:first-child{font-family:monospace}.meta-badge:nth-child(3){border-color:#38bdf8}.meta-badge:nth-child(4){border-color:#22c55e}.meta-badge:nth-child(5){border-color:#a78bfa}

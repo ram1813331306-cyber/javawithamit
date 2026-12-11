@@ -26,7 +26,7 @@
     "@type": "WebPage",
     "@id": "https://ram1813331306-cyber.github.io/javawithamit/day-04.html#webpage",
     "url": "https://ram1813331306-cyber.github.io/javawithamit/day-04.html",
-    "name": "JavaWithAmit Day 4",
+    "name": "JavaWithAmit Day 4 — 100 Days of Java",
     "description": "Day 4 of Shubh Gupta's JavaWithAmit 100 Days of Java challenge. Completed; verified solution details are published only when available.",
     "inLanguage": "en",
     "isPartOf": { "@id": "https://ram1813331306-cyber.github.io/javawithamit/#website" },
@@ -45,22 +45,104 @@
   <main id="main-content" class="static-day-page">
     <div class="container" id="day-4">
       <p class="eyebrow">Completed challenge · Day 4</p>
-      <h1>JavaWithAmit Day 4</h1>
+      <h1>JavaWithAmit Day 4 — 100 Days of Java</h1>
       <p class="static-day-summary">Two Java problem slots for this completed day. Verified solution details appear only when they are published.</p>
       <div class="problem-card-grid">
 
       <article class="problem-card">
-        <h2>Problem 7</h2>
-        <p>Problem statement has not been published.</p>
-        <p class="publication-state">Completed problem — solution unpublished</p>
-        <p class="unpublished">Java solution not published.</p>
+        <h2>The Twin Engines&#39; Performance Trial</h2>
+        <div class="problem-meta"><span class="meta-badge"><b>Problem ID</b> JAVA100-D004-P01</span><span class="meta-badge"><b>Day</b> 04</span><span class="meta-badge"><b>Topic</b> Comparison Logic</span><span class="meta-badge"><b>Difficulty</b> Beginner</span><span class="meta-badge"><b>Role</b> Primary</span></div>
+        <p>Original problem statement, constraints and examples: see the official problem link below.</p>
+        <p class="publication-state">Solution published</p>
+        <div class="detail-block"><span>Approach &amp; Logic</span><p>Compare both scores and handle equality separately. (AI-assisted practice reconstruction; not an original historical submission.)</p></div>
+        <div class="code-label">Java source code</div><button class="copy-button" type="button" onclick="navigator.clipboard.writeText(this.nextElementSibling.innerText).then(()=>this.textContent='Copied').catch(()=>this.textContent='Select code to copy')">Copy code</button><pre><code>import java.util.Scanner;
+
+public class Day4q1 {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        int a = sc.nextInt();
+        int b = sc.nextInt();
+
+        if (a &gt; b) {
+            System.out.println(&quot;ENGINE_A&quot;);
+        } else if (a &lt; b) {
+            System.out.println(&quot;ENGINE_B&quot;);
+        } else {
+            System.out.println(&quot;TIE&quot;);
+        }
+
+        sc.close();
+    }
+}
+</code></pre>
+        <div class="code-label">Sample input</div><pre><code>18 12</code></pre>
+        <div class="code-label">Sample output</div><pre><code>ENGINE_A</code></pre>
+        <p><a href="https://github.com/XYZcoderr/code-tapasya/blob/main/100-days-java-logic-building/challenges/day-004/problem-01-twin-engines-performance-trial/1-question.md">Official problem ↗</a></p>
+        <details><summary>Official test cases (12)</summary><div class="detail-block"><p>Test 1 · Passed</p><p>Input</p><pre><code>18 12</code></pre><p>Expected output</p><pre><code>ENGINE_A</code></pre></div><div class="detail-block"><p>Test 2 · Passed</p><p>Input</p><pre><code>7 15</code></pre><p>Expected output</p><pre><code>ENGINE_B</code></pre></div><div class="detail-block"><p>Test 3 · Passed</p><p>Input</p><pre><code>9 9</code></pre><p>Expected output</p><pre><code>TIE</code></pre></div><div class="detail-block"><p>Test 4 · Passed</p><p>Input</p><pre><code>-4 -9</code></pre><p>Expected output</p><pre><code>ENGINE_A</code></pre></div><div class="detail-block"><p>Test 5 · Passed</p><p>Input</p><pre><code>-9 -4</code></pre><p>Expected output</p><pre><code>ENGINE_B</code></pre></div><div class="detail-block"><p>Test 6 · Passed</p><p>Input</p><pre><code>0 0</code></pre><p>Expected output</p><pre><code>TIE</code></pre></div><div class="detail-block"><p>Test 7 · Passed</p><p>Input</p><pre><code>0 -1</code></pre><p>Expected output</p><pre><code>ENGINE_A</code></pre></div><div class="detail-block"><p>Test 8 · Passed</p><p>Input</p><pre><code>-1 0</code></pre><p>Expected output</p><pre><code>ENGINE_B</code></pre></div><div class="detail-block"><p>Test 9 · Passed</p><p>Input</p><pre><code>1000000000 -1000000000</code></pre><p>Expected output</p><pre><code>ENGINE_A</code></pre></div><div class="detail-block"><p>Test 10 · Passed</p><p>Input</p><pre><code>-1000000000 1000000000</code></pre><p>Expected output</p><pre><code>ENGINE_B</code></pre></div><div class="detail-block"><p>Test 11 · Passed</p><p>Input</p><pre><code>1 2</code></pre><p>Expected output</p><pre><code>ENGINE_B</code></pre></div><div class="detail-block"><p>Test 12 · Passed</p><p>Input</p><pre><code>2 1</code></pre><p>Expected output</p><pre><code>ENGINE_A</code></pre></div></details>
+        <p>Time: O(1) · Space: O(1)</p>
+        <div class="detail-block"><span>Key Learnings</span><p>Learning objectives: Compare two signed integers precisely; Handle greater-than, less-than, and equality cases; Build mutually exclusive conditional branches; Test negative and boundary values</p></div>
+        <p><a href="https://github.com/ram1813331306-cyber/javawithamit/blob/main/solutions/Day04/Day4q1.java">GitHub solution ↗</a></p>
+        <div class="problem-links"><a href="day-04-problem-01.html">Open individual problem ↗</a> <button class="share-button" type="button" onclick="navigator.clipboard.writeText('https://ram1813331306-cyber.github.io/javawithamit/day-04-problem-01.html').then(()=>this.textContent='Copied').catch(()=>window.prompt('Copy problem link','https://ram1813331306-cyber.github.io/javawithamit/day-04-problem-01.html'))">Copy problem link</button> <a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fram1813331306-cyber.github.io%2Fjavawithamit%2Fday-04-problem-01.html">Share on LinkedIn ↗</a></div>
       </article>
 
       <article class="problem-card">
-        <h2>Problem 8</h2>
-        <p>Problem statement has not been published.</p>
-        <p class="publication-state">Completed problem — solution unpublished</p>
-        <p class="unpublished">Java solution not published.</p>
+        <h2>The Championship Scoreboard</h2>
+        <div class="problem-meta"><span class="meta-badge"><b>Problem ID</b> JAVA100-D004-P02</span><span class="meta-badge"><b>Day</b> 04</span><span class="meta-badge"><b>Topic</b> Comparison Logic</span><span class="meta-badge"><b>Difficulty</b> Beginner</span><span class="meta-badge"><b>Role</b> Challenge Extension</span></div>
+        <p>Original problem statement, constraints and examples: see the official problem link below.</p>
+        <p class="publication-state">Solution published</p>
+        <div class="detail-block"><span>Approach &amp; Logic</span><p>Find the maximum score and count how many scores equal it. (AI-assisted practice reconstruction; not an original historical submission.)</p></div>
+        <div class="code-label">Java source code</div><button class="copy-button" type="button" onclick="navigator.clipboard.writeText(this.nextElementSibling.innerText).then(()=>this.textContent='Copied').catch(()=>this.textContent='Select code to copy')">Copy code</button><pre><code>import java.util.Scanner;
+
+public class Day4q2 {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        int a = sc.nextInt();
+        int b = sc.nextInt();
+        int c = sc.nextInt();
+
+        int max = Math.max(a, Math.max(b, c));
+        int count = 0;
+
+        if (a == max) {
+            count++;
+        }
+        if (b == max) {
+            count++;
+        }
+        if (c == max) {
+            count++;
+        }
+
+        System.out.println(max);
+        System.out.println(count);
+
+        sc.close();
+    }
+}
+</code></pre>
+        <div class="code-label">Sample input</div><pre><code>92 85 78</code></pre>
+        <div class="code-label">Sample output</div><pre><code>92
+1</code></pre>
+        <p><a href="https://github.com/XYZcoderr/code-tapasya/blob/main/100-days-java-logic-building/challenges/day-004/problem-02-championship-scoreboard/1-question.md">Official problem ↗</a></p>
+        <details><summary>Official test cases (12)</summary><div class="detail-block"><p>Test 1 · Passed</p><p>Input</p><pre><code>92 85 78</code></pre><p>Expected output</p><pre><code>92
+1</code></pre></div><div class="detail-block"><p>Test 2 · Passed</p><p>Input</p><pre><code>76 91 91</code></pre><p>Expected output</p><pre><code>91
+2</code></pre></div><div class="detail-block"><p>Test 3 · Passed</p><p>Input</p><pre><code>88 88 88</code></pre><p>Expected output</p><pre><code>88
+3</code></pre></div><div class="detail-block"><p>Test 4 · Passed</p><p>Input</p><pre><code>-5 -2 -9</code></pre><p>Expected output</p><pre><code>-2
+1</code></pre></div><div class="detail-block"><p>Test 5 · Passed</p><p>Input</p><pre><code>4 9 2</code></pre><p>Expected output</p><pre><code>9
+1</code></pre></div><div class="detail-block"><p>Test 6 · Passed</p><p>Input</p><pre><code>9 4 9</code></pre><p>Expected output</p><pre><code>9
+2</code></pre></div><div class="detail-block"><p>Test 7 · Passed</p><p>Input</p><pre><code>4 9 9</code></pre><p>Expected output</p><pre><code>9
+2</code></pre></div><div class="detail-block"><p>Test 8 · Passed</p><p>Input</p><pre><code>0 0 -1</code></pre><p>Expected output</p><pre><code>0
+2</code></pre></div><div class="detail-block"><p>Test 9 · Passed</p><p>Input</p><pre><code>-1 -1 -1</code></pre><p>Expected output</p><pre><code>-1
+3</code></pre></div><div class="detail-block"><p>Test 10 · Passed</p><p>Input</p><pre><code>1000000000 999999999 1000000000</code></pre><p>Expected output</p><pre><code>1000000000
+2</code></pre></div><div class="detail-block"><p>Test 11 · Passed</p><p>Input</p><pre><code>-1000000000 -999999999 -1000000000</code></pre><p>Expected output</p><pre><code>-999999999
+1</code></pre></div><div class="detail-block"><p>Test 12 · Passed</p><p>Input</p><pre><code>5 6 7</code></pre><p>Expected output</p><pre><code>7
+1</code></pre></div></details>
+        <p>Time: O(1) · Space: O(1)</p>
+        <div class="detail-block"><span>Key Learnings</span><p>Learning objectives: Find a maximum without sorting; Count values tied at a maximum; Separate maximum selection from tie counting; Handle negative and boundary values</p></div>
+        <p><a href="https://github.com/ram1813331306-cyber/javawithamit/blob/main/solutions/Day04/Day4q2.java">GitHub solution ↗</a></p>
+        <div class="problem-links"><a href="day-04-problem-02.html">Open individual problem ↗</a> <button class="share-button" type="button" onclick="navigator.clipboard.writeText('https://ram1813331306-cyber.github.io/javawithamit/day-04-problem-02.html').then(()=>this.textContent='Copied').catch(()=>window.prompt('Copy problem link','https://ram1813331306-cyber.github.io/javawithamit/day-04-problem-02.html'))">Copy problem link</button> <a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fram1813331306-cyber.github.io%2Fjavawithamit%2Fday-04-problem-02.html">Share on LinkedIn ↗</a></div>
       </article>
       </div>
       <nav class="day-pagination" aria-label="Published challenge navigation"><a href="day-03.html" rel="prev">← Day 3</a><a href="day-05.html" rel="next">Day 5 →</a></nav>

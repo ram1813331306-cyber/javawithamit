@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#07111f">
+  <meta name="description" content="Java solution and practice details for The Undersea City&#39;s Water Conservation Bill, Day 7, Problem 2 of JavaWithAmit.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://ram1813331306-cyber.github.io/javawithamit/day-07-problem-02.html">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="The Undersea City&#39;s Water Conservation Bill — Day 7, Problem 2 | JavaWithAmit">
+  <meta property="og:description" content="Java solution and practice details for The Undersea City&#39;s Water Conservation Bill, Day 7, Problem 2 of JavaWithAmit.">
+  <meta property="og:url" content="https://ram1813331306-cyber.github.io/javawithamit/day-07-problem-02.html">
+  <meta property="og:image" content="https://ram1813331306-cyber.github.io/javawithamit/assets/java-with-amit-og.png">
+  <meta property="og:image:alt" content="JavaWithAmit 100 Days of Java challenge">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="The Undersea City&#39;s Water Conservation Bill — Day 7, Problem 2 | JavaWithAmit">
+  <meta name="twitter:description" content="Java solution and practice details for The Undersea City&#39;s Water Conservation Bill, Day 7, Problem 2 of JavaWithAmit.">
+  <meta name="twitter:image" content="https://ram1813331306-cyber.github.io/javawithamit/assets/java-with-amit-og.png">
+  <title>The Undersea City&#39;s Water Conservation Bill — Day 7, Problem 2 | JavaWithAmit | Shubh Gupta</title>
+  <link rel="stylesheet" href="style.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "@id": "https://ram1813331306-cyber.github.io/javawithamit/day-07-problem-02.html#webpage",
+    "url": "https://ram1813331306-cyber.github.io/javawithamit/day-07-problem-02.html",
+    "name": "The Undersea City's Water Conservation Bill — Day 7, Problem 2 | JavaWithAmit",
+    "description": "Java solution and practice details for The Undersea City's Water Conservation Bill, Day 7, Problem 2 of JavaWithAmit.",
+    "inLanguage": "en",
+    "isPartOf": { "@id": "https://ram1813331306-cyber.github.io/javawithamit/#website" },
+    "author": { "@id": "https://ram1813331306-cyber.github.io/javawithamit/#shubh-gupta" }
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header class="site-header scrolled">
+    <nav class="navbar container" aria-label="Primary navigation">
+      <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">&lt;/&gt;</span><span>Java With Amit</span></a>
+      <div class="nav-menu static-menu"><a href="index.html#progress">Progress</a><a href="index.html#journal">Journal</a><a href="index.html#connect">Connect</a></div>
+    </nav>
+  </header>
+  <main id="main-content" class="static-day-page">
+    <div class="container" id="day-7">
+      <p class="eyebrow">Completed challenge · Day 7</p>
+      <h1>The Undersea City&#39;s Water Conservation Bill — Day 7, Problem 2 | JavaWithAmit</h1>
+      <p class="static-day-summary">Problem 2 · <a href="day-07.html">View complete Day 7</a></p>
+      <div class="problem-card-grid" style="grid-template-columns:minmax(0,1fr)">
+
+      <article class="problem-card">
+        <h2>The Undersea City&#39;s Water Conservation Bill</h2>
+        <div class="problem-meta"><span class="meta-badge"><b>Problem ID</b> JAVA100-D007-P02</span><span class="meta-badge"><b>Day</b> 07</span><span class="meta-badge"><b>Difficulty</b> Beginner</span></div>
+        <p>Original problem statement, constraints and examples: see the official problem link below.</p>
+        <p class="publication-state">Solution published</p>
+        <div class="detail-block"><span>Approach &amp; Logic</span><p>Calculate the progressive bill using the first 100 units, next 100 units and remaining units.</p></div>
+        <div class="code-label">Java source code</div><button class="copy-button" type="button" onclick="navigator.clipboard.writeText(this.nextElementSibling.innerText).then(()=>this.textContent='Copied').catch(()=>this.textContent='Select code to copy')">Copy code</button><pre><code>import java.util.Scanner;
+
+public class Day7q2 {
+    public static void main(String[] args) {
+        Scanner sc= new Scanner(System.in);
+
+        int units = sc.nextInt();
+        long bill;
+
+        if(units&lt;=100 ){
+            bill = units * 2;
+        }
+        
+        else if(units&lt;=200){
+            bill = 200 + (units - 100 ) * 3;    
+        }
+        else{
+            bill = 500 + (units - 200) * 5;
+        }
+        
+        System.out.println(bill);
+    
+        sc.close();
+    }
+    
+
+
+    }
+    
+
+</code></pre>
+        <div class="code-label">Sample input</div><pre><code>0</code></pre>
+        <div class="code-label">Sample output</div><pre><code>0</code></pre>
+        <p><a href="https://github.com/XYZcoderr/code-tapasya/blob/main/100-days-java-logic-building/challenges/day-007/problem-02-undersea-city-water-bill/1-question.md">Official problem ↗</a></p>
+        <details><summary>Official test cases (12)</summary><div class="detail-block"><p>Test 1 · Passed</p><p>Input</p><pre><code>0</code></pre><p>Expected output</p><pre><code>0</code></pre></div><div class="detail-block"><p>Test 2 · Passed</p><p>Input</p><pre><code>1</code></pre><p>Expected output</p><pre><code>2</code></pre></div><div class="detail-block"><p>Test 3 · Passed</p><p>Input</p><pre><code>50</code></pre><p>Expected output</p><pre><code>100</code></pre></div><div class="detail-block"><p>Test 4 · Passed</p><p>Input</p><pre><code>99</code></pre><p>Expected output</p><pre><code>198</code></pre></div><div class="detail-block"><p>Test 5 · Passed</p><p>Input</p><pre><code>100</code></pre><p>Expected output</p><pre><code>200</code></pre></div><div class="detail-block"><p>Test 6 · Passed</p><p>Input</p><pre><code>101</code></pre><p>Expected output</p><pre><code>203</code></pre></div><div class="detail-block"><p>Test 7 · Passed</p><p>Input</p><pre><code>150</code></pre><p>Expected output</p><pre><code>350</code></pre></div><div class="detail-block"><p>Test 8 · Passed</p><p>Input</p><pre><code>199</code></pre><p>Expected output</p><pre><code>497</code></pre></div><div class="detail-block"><p>Test 9 · Passed</p><p>Input</p><pre><code>200</code></pre><p>Expected output</p><pre><code>500</code></pre></div><div class="detail-block"><p>Test 10 · Passed</p><p>Input</p><pre><code>201</code></pre><p>Expected output</p><pre><code>505</code></pre></div><div class="detail-block"><p>Test 11 · Passed</p><p>Input</p><pre><code>250</code></pre><p>Expected output</p><pre><code>750</code></pre></div><div class="detail-block"><p>Test 12 · Passed</p><p>Input</p><pre><code>100000</code></pre><p>Expected output</p><pre><code>499500</code></pre></div></details>
+        <p>Time: O(1) · Space: O(1)</p>
+        <div class="detail-block"><span>Key Learnings</span><p>Learning objectives: ordered_conditional_branches; threshold_classification; interval_partitioning; flat_tier_pricing; progressive_pricing; boundary_testing</p></div>
+        <p><a href="https://github.com/ram1813331306-cyber/javawithamit/blob/main/solutions/Day07/Day7q2.java">GitHub solution ↗</a></p>
+        <div class="problem-links"><a href="day-07-problem-02.html">Open individual problem ↗</a> <button class="share-button" type="button" onclick="navigator.clipboard.writeText('https://ram1813331306-cyber.github.io/javawithamit/day-07-problem-02.html').then(()=>this.textContent='Copied').catch(()=>window.prompt('Copy problem link','https://ram1813331306-cyber.github.io/javawithamit/day-07-problem-02.html'))">Copy problem link</button> <a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fram1813331306-cyber.github.io%2Fjavawithamit%2Fday-07-problem-02.html">Share on LinkedIn ↗</a></div>
+      </article>
+      </div>
+      <nav class="day-pagination" aria-label="Published challenge navigation"><a href="day-06.html" rel="prev">← Day 6</a><a href="day-08.html" rel="next">Day 8 →</a></nav>
+    </div>
+  </main>
+  <footer class="site-footer"><div class="container footer-bottom"><span>© 2026 JavaWithAmit · Shubh Gupta</span><span>#JavaWithAmit</span></div></footer>
+</body>
+</html>

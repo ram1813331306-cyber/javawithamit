@@ -282,7 +282,7 @@ function renderJournal(resetPage = true) {
         </div>
       </header>
       <div class="problem-card-grid">
-        ${entry.problems.map((problem) => problemCardHtml(problem, status)).join("")}
+        ${entry.problems.map((problem) => problemCardHtml(problem, status, entry.day)).join("")}
       </div>
     `;
     journalList.appendChild(article);
@@ -296,7 +296,9 @@ function renderJournal(resetPage = true) {
       : "All challenge days loaded";
 }
 
-function problemCardHtml(problem, dayStatus) {
+function problemCardHtml(problem, dayStatus, day) {
+  const problemUrl = challengeData.siteUrl + `day-${String(day).padStart(2,"0")}-problem-${String((problem.number-1)%2+1).padStart(2,"0")}.html`;
+  const shareLinks = problem.solutionPublished && problem.sourceCode ? `<div class="problem-links"><a href="${escapeHtml(problemUrl)}">Open individual problem ↗</a><button class="share-button" type="button" data-share-problem="${escapeHtml(problemUrl)}">Copy problem link</button><a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/sharing/share-offsite/?url=${encodeURIComponent(problemUrl)}">Share on LinkedIn ↗</a></div>` : "";
   const title = problem.title
     ? escapeHtml(problem.title)
     : `Problem ${problem.number}`;
@@ -304,7 +306,7 @@ function problemCardHtml(problem, dayStatus) {
     ? `<p>${escapeHtml(problem.statement)}</p>`
     : `<p>${dayStatus === "upcoming" ? "Problem details pending." : "Completed problem — solution details unpublished."}</p>`;
   const approach = problem.approach
-    ? detailBlockHtml("My approach", problem.approach)
+    ? detailBlockHtml("Approach", problem.approach)
     : "";
   const difficulty = problem.difficulty
     ? `<dl><dt>Difficulty</dt><dd>${escapeHtml(problem.difficulty)}</dd></dl>`
@@ -341,16 +343,16 @@ function problemCardHtml(problem, dayStatus) {
   return `
     <section class="problem-card">
       <h3>${title}</h3>
+      <div class="problem-meta">${[["Problem ID",problem.problemId],["Day",problem.day ? String(problem.day).padStart(2,"0") : ""],["Topic",problem.topic],["Difficulty",problem.difficulty],["Role",problem.role]].filter(([,v])=>v).map(([k,v])=>`<span class="meta-badge"><b>${k}</b> ${escapeHtml(v)}</span>`).join("")}</div>
       ${statement}
       ${approach}
-      ${difficulty}
-      ${topic}
       ${sourceCode}
-      ${input}
-      ${output}
+      ${input}${output}
+      ${problem.testCases?.length ? `<details><summary>Official test cases (${problem.testCases.length})</summary>${problem.testCases.map((t,i)=>`<div class="detail-block"><span>Test ${i+1} · ${escapeHtml(t.status || "Not run")}</span><div class="code-label">Input</div><pre><code>${escapeHtml(t.input)}</code></pre><div class="code-label">Expected output</div><pre><code>${escapeHtml(t.output)}</code></pre></div>`).join("")}</details>` : ""}
       ${complexity}
       ${learned}
       ${links ? `<div class="problem-links">${links}</div>` : ""}
+      ${shareLinks}
     </section>
   `;
 }
@@ -576,6 +578,12 @@ function initialize() {
         return;
       }
 
+      const problemShare = event.target.closest("[data-share-problem]");
+      if (problemShare) {
+        const url = problemShare.dataset.shareProblem;
+        Promise.resolve().then(()=>navigator.clipboard.writeText(url)).then(()=>problemShare.textContent="Copied!").catch(()=>window.prompt("Copy problem link",url));
+        return;
+      }
       const shareButton = event.target.closest("[data-share-day]");
       if (shareButton) {
         shareCompletedDay(Number(shareButton.dataset.shareDay));
