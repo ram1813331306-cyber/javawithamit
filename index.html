@@ -8,19 +8,22 @@
   <meta name="keywords" content="JavaWithAmit, Java With Amit, Shubh Gupta Java Challenge, Java learning, 100 Days Java Challenge">
   <meta name="author" content="Shubh Gupta">
   <meta name="robots" content="index, follow">
-  <link rel="canonical" href="https://USERNAME.github.io/REPOSITORY/">
+  <link rel="canonical" href="https://ram1813331306-cyber.github.io/javawithamit/">
 
   <meta property="og:type" content="website">
   <meta property="og:title" content="Java With Amit – 100 Days Java Challenge">
   <meta property="og:description" content="Follow Shubh Gupta's JavaWithAmit 100-day learning journey with a roadmap, journal, code snippets, and interactive progress tracker.">
-  <meta property="og:url" content="https://USERNAME.github.io/REPOSITORY/">
-  <meta property="og:image" content="https://USERNAME.github.io/REPOSITORY/assets/java-with-amit-og.png">
+  <meta property="og:url" content="https://ram1813331306-cyber.github.io/javawithamit/">
+  <meta property="og:image" content="https://ram1813331306-cyber.github.io/javawithamit/assets/java-with-amit-og.png">
   <meta property="og:site_name" content="Java With Amit">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Java With Amit – 100 Days Java Challenge">
   <meta name="twitter:description" content="A 100-day Java learning journey by Shubh Gupta, guided by Amit Kumar Gosh Sir.">
+  <meta name="twitter:url" content="https://ram1813331306-cyber.github.io/javawithamit/">
+  <meta name="twitter:image" content="https://ram1813331306-cyber.github.io/javawithamit/assets/java-with-amit-og.png">
 
   <title>JavaWithAmit – 100 Days Java Challenge | Shubh Gupta</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="style.css">
   <script type="application/ld+json">
   {
@@ -28,8 +31,8 @@
     "@graph": [
       {
         "@type": "WebSite",
-        "@id": "https://USERNAME.github.io/REPOSITORY/#website",
-        "url": "https://USERNAME.github.io/REPOSITORY/",
+        "@id": "https://ram1813331306-cyber.github.io/javawithamit/#website",
+        "url": "https://ram1813331306-cyber.github.io/javawithamit/",
         "name": "Java With Amit – 100 Days Java Challenge",
         "description": "A 100-day Java learning journey by Shubh Gupta.",
         "inLanguage": "en",
@@ -40,7 +43,7 @@
       },
       {
         "@type": "Person",
-        "@id": "https://USERNAME.github.io/REPOSITORY/#shubh-gupta",
+        "@id": "https://ram1813331306-cyber.github.io/javawithamit/#shubh-gupta",
         "name": "Shubh Gupta",
         "url": "https://www.linkedin.com/in/shubh-gupta-001883396/",
         "sameAs": [
@@ -191,7 +194,46 @@
         <div class="section-heading reveal">
           <p class="eyebrow">Interactive tracker</p>
           <h2 id="progress-title">Your 100-day<br><span>progress map.</span></h2>
-          <p>Click a day to cycle through upcoming, in progress, and completed. Your choices stay in this browser using localStorage.</p>
+          <p>Published challenge progress is loaded from the verified challenge data. The 100-day tracker is read-only and always reflects the saved challenge status.</p>
+        </div>
+
+        <div class="dashboard-grid reveal">
+          <article class="dashboard-stat">
+            <span>Completed days</span>
+            <strong id="dashboard-days">0/100</strong>
+            <small>Published completed days</small>
+          </article>
+          <article class="dashboard-stat">
+            <span>Problems solved</span>
+            <strong id="dashboard-problems">0/200</strong>
+            <small>Two problems per day</small>
+          </article>
+          <article class="dashboard-stat">
+            <span>Problems remaining</span>
+            <strong id="dashboard-remaining">200/200</strong>
+            <small>200-problem target</small>
+          </article>
+          <article class="dashboard-stat">
+            <span>Overall progress</span>
+            <strong id="dashboard-overall">0%</strong>
+            <small>Across the full challenge</small>
+          </article>
+          <article class="dashboard-stat">
+            <span>Current streak</span>
+            <strong id="dashboard-streak">0 Days</strong>
+            <small>Consecutive completed days</small>
+          </article>
+        </div>
+
+        <div class="next-day-panel glass-card reveal">
+          <div>
+            <p class="eyebrow">Next challenge</p>
+            <h3 id="next-challenge-day">Loading challenge...</h3>
+          </div>
+          <div>
+            <span>Today's problem pair</span>
+            <strong id="next-challenge-problems">Loading problems...</strong>
+          </div>
         </div>
 
         <div class="progress-panel glass-card reveal">
@@ -212,6 +254,24 @@
           <button class="reset-button" id="reset-progress" type="button">Reset progress</button>
         </div>
 
+        <div class="milestones reveal" aria-label="Challenge milestones">
+          <article class="milestone-badge" data-days="10">
+            <span>Milestone</span><strong>10 Days</strong><small>Upcoming</small>
+          </article>
+          <article class="milestone-badge" data-days="25">
+            <span>Milestone</span><strong>25 Days</strong><small>Upcoming</small>
+          </article>
+          <article class="milestone-badge" data-days="50">
+            <span>Milestone</span><strong>50 Days</strong><small>Upcoming</small>
+          </article>
+          <article class="milestone-badge" data-days="75">
+            <span>Milestone</span><strong>75 Days</strong><small>Upcoming</small>
+          </article>
+          <article class="milestone-badge" data-days="100">
+            <span>Milestone</span><strong>100 Days</strong><small>Upcoming</small>
+          </article>
+        </div>
+
         <div class="tracker-controls reveal">
           <div class="filter-group" role="group" aria-label="Filter tracker by status">
             <button class="filter-button active" type="button" data-filter="all" aria-pressed="true">All days</button>
@@ -219,7 +279,7 @@
             <button class="filter-button" type="button" data-filter="in-progress" aria-pressed="false">In progress</button>
             <button class="filter-button" type="button" data-filter="upcoming" aria-pressed="false">Upcoming</button>
           </div>
-          <p class="tracker-help">Tip: click a day card to update its status.</p>
+          <p class="tracker-help">Tip: use the filters to view completed, in-progress, or upcoming days.</p>
         </div>
 
         <div class="day-grid" id="day-grid" aria-label="100-day progress tracker"></div>
@@ -232,7 +292,7 @@
         <div class="section-heading reveal">
           <p class="eyebrow">Learning journal</p>
           <h2 id="journal-title">Document the<br><span>daily discoveries.</span></h2>
-          <p>Search the learning journal or filter entries by status. Journal content is maintained in the <code>journalEntries</code> array in <code>script.js</code>.</p>
+          <p>Search the learning journal or filter entries by status and Java topic.</p>
         </div>
 
         <div class="journal-toolbar reveal">
@@ -247,10 +307,14 @@
             <option value="in-progress">In progress</option>
             <option value="upcoming">Upcoming</option>
           </select>
+          <select id="topic-filter" aria-label="Filter learning entries by Java topic">
+            <option value="all">All Java topics</option>
+          </select>
         </div>
 
         <div class="journal-list" id="journal-list"></div>
         <p class="empty-state" id="journal-empty" hidden>No learning entries match your search.</p>
+        <button class="load-more-button" id="load-more" type="button" hidden>Load more</button>
       </div>
     </section>
 
@@ -380,6 +444,7 @@ System.out.println(name + " is learning Java.");</code></pre>
     </div>
   </footer>
 
+  <script src="challenge-data.js" defer></script>
   <script src="script.js" defer></script>
 </body>
 </html>

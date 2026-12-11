@@ -28,6 +28,57 @@ const journalSearch = document.getElementById("journal-search");
 const journalFilter = document.getElementById("journal-filter");
 const topicFilter = document.getElementById("topic-filter");
 const loadMoreButton = document.getElementById("load-more");
+const resetProgressButton = document.getElementById("reset-progress");
+
+function validateChallengeData(data) {
+  if (!data || !Array.isArray(data.entries)) {
+    throw new Error("Challenge data is unavailable. Ensure challenge-data.js loads before script.js.");
+  }
+
+  if (
+    data.totalDays !== 100 ||
+    data.problemsPerDay !== 2 ||
+    data.totalProblems !== 200 ||
+    data.entries.length !== data.totalDays
+  ) {
+    throw new Error("Challenge data has an invalid 100-day or 200-problem structure.");
+  }
+
+  data.entries.forEach((entry, index) => {
+    if (
+      !entry ||
+      entry.day !== index + 1 ||
+      !Number.isInteger(entry.solvedProblems) ||
+      entry.solvedProblems < 0 ||
+      entry.solvedProblems > data.problemsPerDay ||
+      !Array.isArray(entry.problems) ||
+      entry.problems.length !== data.problemsPerDay
+    ) {
+      throw new Error(`Challenge data is invalid for day ${index + 1}.`);
+    }
+  });
+}
+
+function showInitializationError(error) {
+  console.error("JavaWithAmit initialization failed.", error);
+
+  const main = document.getElementById("main-content");
+  if (!main) {
+    return;
+  }
+
+  const existingError = main.querySelector(".initialization-error");
+  if (existingError) {
+    existingError.remove();
+  }
+
+  const errorPanel = document.createElement("div");
+  errorPanel.className = "initialization-error";
+  errorPanel.setAttribute("role", "alert");
+  errorPanel.textContent =
+    "The challenge tracker could not initialize. Existing website content remains available.";
+  main.prepend(errorPanel);
+}
 
 function getStatus(entry) {
   if (entry.solvedProblems >= challengeData.problemsPerDay) {
@@ -401,7 +452,7 @@ function fallbackCopy(text) {
 async function shareCompletedDay(day) {
   const dayNumber = String(day).padStart(2, "0");
   const url = `${challengeData.siteUrl}day-${dayNumber}.html#day-${day}`;
-  const text = `JavaWithAmit — completed Day ${day} of the 100 Days of Java — Logic Building Challenge by Shubh Gupta. #JavaWithAmit`;
+  const text = `JavaWithAmit — completed Day ${day} of the 100 Days of Java — Logic Building Challenge by Shubh Gupta. #JavaWithAmit #DSAWithAmit #JAVAWithAmit #DSAChallenge #ProblemSolving #LeetCodeChallenge #DataStructuresAndAlgorithms`;
 
   if (navigator.share) {
     try {
@@ -473,49 +524,72 @@ function setupScrollEffects() {
 }
 
 function initialize() {
-  createDayCards();
-  updateProgressSummary();
-  populateTopicFilter();
-  renderJournal();
-  setupMobileMenu();
-  setupScrollEffects();
+  try {
+    validateChallengeData(challengeData);
+    createDayCards();
+    updateProgressSummary();
+    populateTopicFilter();
+    renderJournal();
+    setupMobileMenu();
+    setupScrollEffects();
 
-  document.getElementById("current-year").textContent = String(new Date().getFullYear());
+    document.getElementById("current-year").textContent = String(new Date().getFullYear());
 
-  document.querySelectorAll(".filter-button").forEach((button) => {
-    button.addEventListener("click", () => {
-      document.querySelectorAll(".filter-button").forEach((item) => {
-        item.classList.toggle("active", item === button);
-        item.setAttribute("aria-pressed", String(item === button));
+    document.querySelectorAll(".filter-button").forEach((button) => {
+      button.addEventListener("click", () => {
+        document.querySelectorAll(".filter-button").forEach((item) => {
+          item.classList.toggle("active", item === button);
+          item.setAttribute("aria-pressed", String(item === button));
+        });
+        applyTrackerFilter(button.dataset.filter);
       });
-      applyTrackerFilter(button.dataset.filter);
     });
-  });
 
-  journalSearch.addEventListener("input", () => renderJournal(true));
-  journalFilter.addEventListener("change", () => renderJournal(true));
-  topicFilter.addEventListener("change", () => renderJournal(true));
-  loadMoreButton.addEventListener("click", () => {
-    state.journalPage += 1;
-    renderJournal(false);
-  });
+    journalSearch.addEventListener("input", () => renderJournal(true));
+    journalFilter.addEventListener("change", () => renderJournal(true));
+    topicFilter.addEventListener("change", () => renderJournal(true));
+    loadMoreButton.addEventListener("click", () => {
+      state.journalPage += 1;
+      renderJournal(false);
+    });
 
-  journalList.addEventListener("click", (event) => {
-    const copyButton = event.target.closest(".problem-copy");
-    if (copyButton) {
-      copySnippet(copyButton);
-      return;
-    }
+    resetProgressButton.addEventListener("click", () => {
+      state.trackerFilter = "all";
+      state.journalPage = 1;
+      journalSearch.value = "";
+      journalFilter.value = "all";
+      topicFilter.value = "all";
+      document.querySelectorAll(".filter-button").forEach((button) => {
+        const active = button.dataset.filter === "all";
+        button.classList.toggle("active", active);
+        button.setAttribute("aria-pressed", String(active));
+      });
+      applyTrackerFilter("all");
+      renderJournal(true);
+      trackerAnnouncement.textContent = "Published challenge view reset.";
+    });
 
-    const shareButton = event.target.closest("[data-share-day]");
-    if (shareButton) {
-      shareCompletedDay(Number(shareButton.dataset.shareDay));
-    }
-  });
+    journalList.addEventListener("click", (event) => {
+      const copyButton = event.target.closest(".problem-copy");
+      if (copyButton) {
+        copySnippet(copyButton);
+        return;
+      }
 
-  document.querySelectorAll(".copy-button:not(.problem-copy)").forEach((button) => {
-    button.addEventListener("click", () => copySnippet(button));
-  });
+      const shareButton = event.target.closest("[data-share-day]");
+      if (shareButton) {
+        shareCompletedDay(Number(shareButton.dataset.shareDay));
+      }
+    });
+
+    document.querySelectorAll(".copy-button:not(.problem-copy)").forEach((button) => {
+      button.addEventListener("click", () => copySnippet(button));
+    });
+
+    document.documentElement.classList.add("js-ready");
+  } catch (error) {
+    showInitializationError(error);
+  }
 }
 
 initialize();
