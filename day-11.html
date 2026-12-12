@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#07111f">
+  <meta name="description" content="Day 11 of Shubh Gupta&#39;s JavaWithAmit 100 Days of Java challenge. Completed; verified solution details are published only when available.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://ram1813331306-cyber.github.io/javawithamit/day-11.html">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="JavaWithAmit Day 11 — 100 Days of Java">
+  <meta property="og:description" content="Day 11 of Shubh Gupta&#39;s JavaWithAmit 100 Days of Java challenge. Completed; verified solution details are published only when available.">
+  <meta property="og:url" content="https://ram1813331306-cyber.github.io/javawithamit/day-11.html">
+  <meta property="og:image" content="https://ram1813331306-cyber.github.io/javawithamit/assets/java-with-amit-og.png">
+  <meta property="og:image:alt" content="JavaWithAmit 100 Days of Java challenge">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="JavaWithAmit Day 11 — 100 Days of Java">
+  <meta name="twitter:description" content="Day 11 of Shubh Gupta&#39;s JavaWithAmit 100 Days of Java challenge. Completed; verified solution details are published only when available.">
+  <meta name="twitter:image" content="https://ram1813331306-cyber.github.io/javawithamit/assets/java-with-amit-og.png">
+  <title>JavaWithAmit Day 11 — 100 Days of Java | Shubh Gupta</title>
+  <link rel="stylesheet" href="style.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "@id": "https://ram1813331306-cyber.github.io/javawithamit/day-11.html#webpage",
+    "url": "https://ram1813331306-cyber.github.io/javawithamit/day-11.html",
+    "name": "JavaWithAmit Day 11 — 100 Days of Java",
+    "description": "Day 11 of Shubh Gupta's JavaWithAmit 100 Days of Java challenge. Completed; verified solution details are published only when available.",
+    "inLanguage": "en",
+    "isPartOf": { "@id": "https://ram1813331306-cyber.github.io/javawithamit/#website" },
+    "author": { "@id": "https://ram1813331306-cyber.github.io/javawithamit/#shubh-gupta" }
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header class="site-header scrolled">
+    <nav class="navbar container" aria-label="Primary navigation">
+      <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">&lt;/&gt;</span><span>Java With Amit</span></a>
+      <div class="nav-menu static-menu"><a href="index.html#progress">Progress</a><a href="index.html#journal">Journal</a><a href="index.html#connect">Connect</a></div>
+    </nav>
+  </header>
+  <main id="main-content" class="static-day-page">
+    <div class="container" id="day-11">
+      <p class="eyebrow">Completed challenge · Day 11</p>
+      <h1>JavaWithAmit Day 11 — 100 Days of Java</h1>
+      <p class="static-day-summary">Two Java problem slots for this completed day. Verified solution details appear only when they are published.</p>
+      <div class="problem-card-grid">
+
+      <article class="problem-card">
+        <h2>The King&#39;s Counting Oath</h2>
+        <div class="problem-meta"><span class="meta-badge"><b>Problem ID</b> JAVA100-D011-P01</span><span class="meta-badge"><b>Day</b> 11</span><span class="meta-badge"><b>Topic</b> Basic iteration</span><span class="meta-badge"><b>Difficulty</b> Beginner</span></div>
+        <p>Original problem statement, constraints and examples: see the official problem link below.</p>
+        <p class="publication-state">Solution published</p>
+        <div class="detail-block"><span>Approach &amp; Logic</span><p>Participant-submitted solution; review and test before publishing.</p></div>
+        <div class="code-label">Java source code</div><button class="copy-button" type="button" onclick="navigator.clipboard.writeText(this.nextElementSibling.innerText).then(()=>this.textContent='Copied').catch(()=>this.textContent='Select code to copy')">Copy code</button><pre><code>package solutions.Day11;
+
+import java.util.Scanner;
+
+public class Day11q1 {
+    public static void main(String[] args) {
+
+        Scanner sc = new Scanner(System.in);
+
+        int n = sc.nextInt();
+
+        long sum = 0;
+
+        for(int i = 1;i &lt;= n; i++){
+
+            if (i &lt; n) {
+
+                System.out.print(&quot; &quot;);
+            }
+        
+            sum+=i;
+
+            System.out.print(i + &quot; &quot;);
+        }
+
+            System.out.println();
+            System.out.println(sum);
+
+        }
+    }
+</code></pre>
+        <div class="code-label">Sample input</div><pre><code>5</code></pre>
+        <div class="code-label">Sample output</div><pre><code>1 2 3 4 5
+15</code></pre>
+        <p><a href="https://github.com/XYZcoderr/code-tapasya/blob/main/100-days-java-logic-building/challenges/day-011/problem-01-kings-counting-oath/1-question.md">Official problem ↗</a></p>
+        
+        
+        <div class="detail-block"><span>Key Learnings</span><p>Learning objectives: for loop; inclusive range; accumulator; sequential output; loop invariant</p></div>
+        <p><a href="https://github.com/ram1813331306-cyber/javawithamit/blob/main/solutions/Day11/Day11q1.java">GitHub solution ↗</a></p>
+        <div class="problem-links"><a href="day-11-problem-01.html">Open individual problem ↗</a> <button class="share-button" type="button" onclick="navigator.clipboard.writeText('https://ram1813331306-cyber.github.io/javawithamit/day-11-problem-01.html').then(()=>this.textContent='Copied').catch(()=>window.prompt('Copy problem link','https://ram1813331306-cyber.github.io/javawithamit/day-11-problem-01.html'))">Copy problem link</button> <a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fram1813331306-cyber.github.io%2Fjavawithamit%2Fday-11-problem-01.html">Share on LinkedIn ↗</a></div>
+      </article>
+
+      <article class="problem-card">
+        <h2>The Royal Scribe&#39;s Mathematical Shortcut</h2>
+        <div class="problem-meta"><span class="meta-badge"><b>Problem ID</b> JAVA100-D011-P02</span><span class="meta-badge"><b>Day</b> 11</span><span class="meta-badge"><b>Topic</b> Basic iteration</span><span class="meta-badge"><b>Difficulty</b> Beginner</span></div>
+        <p>Original problem statement, constraints and examples: see the official problem link below.</p>
+        <p class="publication-state">Solution published</p>
+        <div class="detail-block"><span>Approach &amp; Logic</span><p>Participant-submitted solution; review and test before publishing.</p></div>
+        <div class="code-label">Java source code</div><button class="copy-button" type="button" onclick="navigator.clipboard.writeText(this.nextElementSibling.innerText).then(()=>this.textContent='Copied').catch(()=>this.textContent='Select code to copy')">Copy code</button><pre><code>package solutions.Day11;
+
+import java.util.Scanner;
+
+public class Day11q2 {
+    public static void main(String[] args) {
+        Scanner scanner = new Scanner(System.in);
+
+        long n = scanner.nextLong();
+
+        long iterativeSum = 0;
+
+        for (long number = 1; number &lt;= n; number++) {
+            iterativeSum = iterativeSum + number;
+        }
+
+        long formulaSum = (n * (n + 1)) / 2;
+
+        System.out.println(iterativeSum);
+        System.out.println(formulaSum);
+
+        if (iterativeSum == formulaSum) {
+            System.out.println(&quot;MATCH&quot;);
+        } else {
+            System.out.println(&quot;MISMATCH&quot;);
+        }
+
+        scanner.close();
+    }
+}</code></pre>
+        <div class="code-label">Sample input</div><pre><code>5</code></pre>
+        <div class="code-label">Sample output</div><pre><code>15
+15
+MATCH</code></pre>
+        <p><a href="https://github.com/XYZcoderr/code-tapasya/blob/main/100-days-java-logic-building/challenges/day-011/problem-02-royal-scribes-mathematical-shortcut/1-question.md">Official problem ↗</a></p>
+        
+        
+        <div class="detail-block"><span>Key Learnings</span><p>Learning objectives: counting loop; accumulator; arithmetic series; formula derivation; independent verification; time complexity; integer overflow</p></div>
+        <p><a href="https://github.com/ram1813331306-cyber/javawithamit/blob/main/solutions/Day11/Day11q2.java">GitHub solution ↗</a></p>
+        <div class="problem-links"><a href="day-11-problem-02.html">Open individual problem ↗</a> <button class="share-button" type="button" onclick="navigator.clipboard.writeText('https://ram1813331306-cyber.github.io/javawithamit/day-11-problem-02.html').then(()=>this.textContent='Copied').catch(()=>window.prompt('Copy problem link','https://ram1813331306-cyber.github.io/javawithamit/day-11-problem-02.html'))">Copy problem link</button> <a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fram1813331306-cyber.github.io%2Fjavawithamit%2Fday-11-problem-02.html">Share on LinkedIn ↗</a></div>
+      </article>
+      </div>
+      <nav class="day-pagination" aria-label="Published challenge navigation"><a href="day-10.html" rel="prev">← Day 10</a><a href="index.html">Challenge home →</a></nav>
+    </div>
+  </main>
+  <footer class="site-footer"><div class="container footer-bottom"><span>© 2026 JavaWithAmit · Shubh Gupta</span><span>#JavaWithAmit</span></div></footer>
+</body>
+</html>

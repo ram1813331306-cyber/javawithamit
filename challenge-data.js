@@ -1873,7 +1873,7 @@
     ]
   },
   "11": {
-    "solvedProblems": 0,
+    "solvedProblems": 2,
     "problems": [
       {
         "number": 21,
@@ -1888,7 +1888,11 @@
         "problemId": "JAVA100-D011-P01",
         "day": 11,
         "role": "",
-        "learned": "Learning objectives: for loop; inclusive range; accumulator; sequential output; loop invariant"
+        "learned": "Learning objectives: for loop; inclusive range; accumulator; sequential output; loop invariant",
+        "sourceCode": "package solutions.Day11;\r\n\r\nimport java.util.Scanner;\r\n\r\npublic class Day11q1 {\r\n    public static void main(String[] args) {\r\n\r\n        Scanner sc = new Scanner(System.in);\r\n\r\n        int n = sc.nextInt();\r\n\r\n        long sum = 0;\r\n\r\n        for(int i = 1;i <= n; i++){\r\n\r\n            if (i < n) {\r\n\r\n                System.out.print(\" \");\r\n            }\r\n        \r\n            sum+=i;\r\n\r\n            System.out.print(i + \" \");\r\n        }\r\n\r\n            System.out.println();\r\n            System.out.println(sum);\r\n\r\n        }\r\n    }\r\n",
+        "solutionPublished": true,
+        "approach": "Participant-submitted solution; review and test before publishing.",
+        "githubUrl": "https://github.com/ram1813331306-cyber/javawithamit/blob/main/solutions/Day11/Day11q1.java"
       },
       {
         "number": 22,
@@ -1903,7 +1907,11 @@
         "problemId": "JAVA100-D011-P02",
         "day": 11,
         "role": "",
-        "learned": "Learning objectives: counting loop; accumulator; arithmetic series; formula derivation; independent verification; time complexity; integer overflow"
+        "learned": "Learning objectives: counting loop; accumulator; arithmetic series; formula derivation; independent verification; time complexity; integer overflow",
+        "sourceCode": "package solutions.Day11;\r\n\r\nimport java.util.Scanner;\r\n\r\npublic class Day11q2 {\r\n    public static void main(String[] args) {\r\n        Scanner scanner = new Scanner(System.in);\r\n\r\n        long n = scanner.nextLong();\r\n\r\n        long iterativeSum = 0;\r\n\r\n        for (long number = 1; number <= n; number++) {\r\n            iterativeSum = iterativeSum + number;\r\n        }\r\n\r\n        long formulaSum = (n * (n + 1)) / 2;\r\n\r\n        System.out.println(iterativeSum);\r\n        System.out.println(formulaSum);\r\n\r\n        if (iterativeSum == formulaSum) {\r\n            System.out.println(\"MATCH\");\r\n        } else {\r\n            System.out.println(\"MISMATCH\");\r\n        }\r\n\r\n        scanner.close();\r\n    }\r\n}",
+        "solutionPublished": true,
+        "approach": "Participant-submitted solution; review and test before publishing.",
+        "githubUrl": "https://github.com/ram1813331306-cyber/javawithamit/blob/main/solutions/Day11/Day11q2.java"
       }
     ]
   },
