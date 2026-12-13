@@ -1916,7 +1916,7 @@
     ]
   },
   "12": {
-    "solvedProblems": 0,
+    "solvedProblems": 2,
     "problems": [
       {
         "number": 23,
@@ -1931,7 +1931,11 @@
         "problemId": "JAVA100-D012-P01",
         "day": 12,
         "role": "",
-        "learned": "Learning objectives: inclusive range traversal; modulo operator; divisibility; conditional counting; counter initialization"
+        "learned": "Learning objectives: inclusive range traversal; modulo operator; divisibility; conditional counting; counter initialization",
+        "sourceCode": "package solutions.Day12;\r\n\r\nimport java.util.Scanner;\r\n\r\npublic class Day12q1 {\r\n    public static void main(String[] args) {\r\n        Scanner scanner = new Scanner(System.in);\r\n\r\n        long l = scanner.nextLong();\r\n        long r = scanner.nextLong();\r\n        long k = scanner.nextLong();\r\n\r\n        long count = 0;\r\n\r\n        for (long number = l; number <= r; number++) {\r\n            if (number % k == 0) {\r\n                count++;\r\n            }\r\n        }\r\n\r\n        System.out.println(count);\r\n\r\n        scanner.close();\r\n    }\r\n}",
+        "solutionPublished": true,
+        "approach": "Participant-submitted solution; review and test before publishing.",
+        "githubUrl": "https://github.com/ram1813331306-cyber/javawithamit/blob/main/solutions/Day12/Day12q1.java"
       },
       {
         "number": 24,
@@ -1946,12 +1950,16 @@
         "problemId": "JAVA100-D012-P02",
         "day": 12,
         "role": "",
-        "learned": "Learning objectives: inclusive range traversal; modulo operator; divisibility; logical AND; compound boolean condition; conditional counting"
+        "learned": "Learning objectives: inclusive range traversal; modulo operator; divisibility; logical AND; compound boolean condition; conditional counting",
+        "sourceCode": "package solutions.Day12;\r\nimport java.util.Scanner;\r\n\r\npublic class Day12q2 {\r\n\r\n\r\n    public static void main(String[] args) {\r\n        Scanner scanner = new Scanner(System.in);\r\n\r\n        long l = scanner.nextLong();\r\n        long r = scanner.nextLong();\r\n        long a = scanner.nextLong();\r\n        long b = scanner.nextLong();\r\n\r\n        long count = 0;\r\n\r\n        for (long number = l; number <= r; number++) {\r\n            if (number % a == 0 && number % b == 0) {\r\n                count++;\r\n            }\r\n        }\r\n\r\n        System.out.println(count);\r\n\r\n        scanner.close();\r\n    }\r\n}\r\n",
+        "solutionPublished": true,
+        "approach": "Participant-submitted solution; review and test before publishing.",
+        "githubUrl": "https://github.com/ram1813331306-cyber/javawithamit/blob/main/solutions/Day12/Day12q2.java"
       }
     ]
   },
   "13": {
-    "solvedProblems": 0,
+    "solvedProblems": 2,
     "problems": [
       {
         "number": 25,
@@ -1966,7 +1974,11 @@
         "problemId": "JAVA100-D013-P01",
         "day": 13,
         "role": "",
-        "learned": "Learning objectives: nested for loops; row and column traversal; inner-loop reinitialization; output formatting"
+        "learned": "Learning objectives: nested for loops; row and column traversal; inner-loop reinitialization; output formatting",
+        "sourceCode": "package solutions.Day13;\r\n\r\nimport java.util.Scanner;\r\n\r\npublic class Day13q1 {\r\n    public static void main(String[] args) {\r\n        Scanner sc = new Scanner(System.in);\r\n\r\n        int R = sc.nextInt(); \r\n        int C = sc.nextInt(); \r\n\r\n        for(int rows = 1; rows <= R; rows++){\r\n            for(int column = 1; column <= C; column++){\r\n                \r\n                if(column>1){\r\n                    System.out.print(\" \");\r\n\r\n                }\r\n                System.out.print(\"*\");\r\n            }\r\n\r\n            System.out.println();\r\n\r\n        }\r\n\r\n        sc.close();\r\n        \r\n    }\r\n    \r\n}\r\n",
+        "solutionPublished": true,
+        "approach": "Participant-submitted solution; review and test before publishing.",
+        "githubUrl": "https://github.com/ram1813331306-cyber/javawithamit/blob/main/solutions/Day13/Day13q1.java"
       },
       {
         "number": 26,
@@ -1981,7 +1993,11 @@
         "problemId": "JAVA100-D013-P02",
         "day": 13,
         "role": "",
-        "learned": "Learning objectives: nested for loops; variable inner-loop bound; row-dependent repetition; triangular numbers; time complexity"
+        "learned": "Learning objectives: nested for loops; variable inner-loop bound; row-dependent repetition; triangular numbers; time complexity",
+        "sourceCode": "package solutions.Day13;\r\n\r\n\r\nimport java.util.Scanner;\r\n\r\npublic class Day13q2 {\r\n    public static void main(String[] args) {\r\n        Scanner scanner = new Scanner(System.in);\r\n\r\n        int n = scanner.nextInt();\r\n\r\n        for (int row = 1; row <= n; row++) {\r\n            for (int column = 1; column <= row; column++) {\r\n                if (column > 1) {\r\n                    System.out.print(\" \");\r\n                }\r\n\r\n                System.out.print(\"*\");\r\n            }\r\n\r\n            System.out.println();\r\n        }\r\n\r\n        scanner.close();\r\n    }\r\n}\r\n    \r\n\r\n",
+        "solutionPublished": true,
+        "approach": "Participant-submitted solution; review and test before publishing.",
+        "githubUrl": "https://github.com/ram1813331306-cyber/javawithamit/blob/main/solutions/Day13/Day13q2.java"
       }
     ]
   },

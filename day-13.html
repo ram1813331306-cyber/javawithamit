@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#07111f">
+  <meta name="description" content="Day 13 of Shubh Gupta&#39;s JavaWithAmit 100 Days of Java challenge. Completed; verified solution details are published only when available.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://ram1813331306-cyber.github.io/javawithamit/day-13.html">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="JavaWithAmit Day 13 — 100 Days of Java">
+  <meta property="og:description" content="Day 13 of Shubh Gupta&#39;s JavaWithAmit 100 Days of Java challenge. Completed; verified solution details are published only when available.">
+  <meta property="og:url" content="https://ram1813331306-cyber.github.io/javawithamit/day-13.html">
+  <meta property="og:image" content="https://ram1813331306-cyber.github.io/javawithamit/assets/java-with-amit-og.png">
+  <meta property="og:image:alt" content="JavaWithAmit 100 Days of Java challenge">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="JavaWithAmit Day 13 — 100 Days of Java">
+  <meta name="twitter:description" content="Day 13 of Shubh Gupta&#39;s JavaWithAmit 100 Days of Java challenge. Completed; verified solution details are published only when available.">
+  <meta name="twitter:image" content="https://ram1813331306-cyber.github.io/javawithamit/assets/java-with-amit-og.png">
+  <title>JavaWithAmit Day 13 — 100 Days of Java | Shubh Gupta</title>
+  <link rel="stylesheet" href="style.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "@id": "https://ram1813331306-cyber.github.io/javawithamit/day-13.html#webpage",
+    "url": "https://ram1813331306-cyber.github.io/javawithamit/day-13.html",
+    "name": "JavaWithAmit Day 13 — 100 Days of Java",
+    "description": "Day 13 of Shubh Gupta's JavaWithAmit 100 Days of Java challenge. Completed; verified solution details are published only when available.",
+    "inLanguage": "en",
+    "isPartOf": { "@id": "https://ram1813331306-cyber.github.io/javawithamit/#website" },
+    "author": { "@id": "https://ram1813331306-cyber.github.io/javawithamit/#shubh-gupta" }
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header class="site-header scrolled">
+    <nav class="navbar container" aria-label="Primary navigation">
+      <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">&lt;/&gt;</span><span>Java With Amit</span></a>
+      <div class="nav-menu static-menu"><a href="index.html#progress">Progress</a><a href="index.html#journal">Journal</a><a href="index.html#connect">Connect</a></div>
+    </nav>
+  </header>
+  <main id="main-content" class="static-day-page">
+    <div class="container" id="day-13">
+      <p class="eyebrow">Completed challenge · Day 13</p>
+      <h1>JavaWithAmit Day 13 — 100 Days of Java</h1>
+      <p class="static-day-summary">Two Java problem slots for this completed day. Verified solution details appear only when they are published.</p>
+      <div class="problem-card-grid">
+
+      <article class="problem-card">
+        <h2>The Greenhouse Light Grid</h2>
+        <div class="problem-meta"><span class="meta-badge"><b>Problem ID</b> JAVA100-D013-P01</span><span class="meta-badge"><b>Day</b> 13</span><span class="meta-badge"><b>Topic</b> Nested loops</span><span class="meta-badge"><b>Difficulty</b> Beginner</span></div>
+        <p>Original problem statement, constraints and examples: see the official problem link below.</p>
+        <p class="publication-state">Solution published</p>
+        <div class="detail-block"><span>Approach &amp; Logic</span><p>Participant-submitted solution; review and test before publishing.</p></div>
+        <div class="code-label">Java source code</div><button class="copy-button" type="button" onclick="navigator.clipboard.writeText(this.nextElementSibling.innerText).then(()=>this.textContent='Copied').catch(()=>this.textContent='Select code to copy')">Copy code</button><pre><code>package solutions.Day13;
+
+import java.util.Scanner;
+
+public class Day13q1 {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        int R = sc.nextInt(); 
+        int C = sc.nextInt(); 
+
+        for(int rows = 1; rows &lt;= R; rows++){
+            for(int column = 1; column &lt;= C; column++){
+                
+                if(column&gt;1){
+                    System.out.print(&quot; &quot;);
+
+                }
+                System.out.print(&quot;*&quot;);
+            }
+
+            System.out.println();
+
+        }
+
+        sc.close();
+        
+    }
+    
+}
+</code></pre>
+        <div class="code-label">Sample input</div><pre><code>3 4</code></pre>
+        <div class="code-label">Sample output</div><pre><code>* * * *
+* * * *
+* * * *</code></pre>
+        <p><a href="https://github.com/XYZcoderr/code-tapasya/blob/main/100-days-java-logic-building/challenges/day-013/problem-01-greenhouse-light-grid/1-question.md">Official problem ↗</a></p>
+        
+        
+        <div class="detail-block"><span>Key Learnings</span><p>Learning objectives: nested for loops; row and column traversal; inner-loop reinitialization; output formatting</p></div>
+        <p><a href="https://github.com/ram1813331306-cyber/javawithamit/blob/main/solutions/Day13/Day13q1.java">GitHub solution ↗</a></p>
+        <div class="problem-links"><a href="day-13-problem-01.html">Open individual problem ↗</a> <button class="share-button" type="button" onclick="navigator.clipboard.writeText('https://ram1813331306-cyber.github.io/javawithamit/day-13-problem-01.html').then(()=>this.textContent='Copied').catch(()=>window.prompt('Copy problem link','https://ram1813331306-cyber.github.io/javawithamit/day-13-problem-01.html'))">Copy problem link</button> <a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fram1813331306-cyber.github.io%2Fjavawithamit%2Fday-13-problem-01.html">Share on LinkedIn ↗</a></div>
+      </article>
+
+      <article class="problem-card">
+        <h2>The Metro Station Staircase Display</h2>
+        <div class="problem-meta"><span class="meta-badge"><b>Problem ID</b> JAVA100-D013-P02</span><span class="meta-badge"><b>Day</b> 13</span><span class="meta-badge"><b>Topic</b> Nested loops</span><span class="meta-badge"><b>Difficulty</b> Beginner</span></div>
+        <p>Original problem statement, constraints and examples: see the official problem link below.</p>
+        <p class="publication-state">Solution published</p>
+        <div class="detail-block"><span>Approach &amp; Logic</span><p>Participant-submitted solution; review and test before publishing.</p></div>
+        <div class="code-label">Java source code</div><button class="copy-button" type="button" onclick="navigator.clipboard.writeText(this.nextElementSibling.innerText).then(()=>this.textContent='Copied').catch(()=>this.textContent='Select code to copy')">Copy code</button><pre><code>package solutions.Day13;
+
+
+import java.util.Scanner;
+
+public class Day13q2 {
+    public static void main(String[] args) {
+        Scanner scanner = new Scanner(System.in);
+
+        int n = scanner.nextInt();
+
+        for (int row = 1; row &lt;= n; row++) {
+            for (int column = 1; column &lt;= row; column++) {
+                if (column &gt; 1) {
+                    System.out.print(&quot; &quot;);
+                }
+
+                System.out.print(&quot;*&quot;);
+            }
+
+            System.out.println();
+        }
+
+        scanner.close();
+    }
+}
+    
+
+</code></pre>
+        <div class="code-label">Sample input</div><pre><code>4</code></pre>
+        <div class="code-label">Sample output</div><pre><code>*
+* *
+* * *
+* * * *</code></pre>
+        <p><a href="https://github.com/XYZcoderr/code-tapasya/blob/main/100-days-java-logic-building/challenges/day-013/problem-02-metro-station-staircase-display/1-question.md">Official problem ↗</a></p>
+        
+        
+        <div class="detail-block"><span>Key Learnings</span><p>Learning objectives: nested for loops; variable inner-loop bound; row-dependent repetition; triangular numbers; time complexity</p></div>
+        <p><a href="https://github.com/ram1813331306-cyber/javawithamit/blob/main/solutions/Day13/Day13q2.java">GitHub solution ↗</a></p>
+        <div class="problem-links"><a href="day-13-problem-02.html">Open individual problem ↗</a> <button class="share-button" type="button" onclick="navigator.clipboard.writeText('https://ram1813331306-cyber.github.io/javawithamit/day-13-problem-02.html').then(()=>this.textContent='Copied').catch(()=>window.prompt('Copy problem link','https://ram1813331306-cyber.github.io/javawithamit/day-13-problem-02.html'))">Copy problem link</button> <a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fram1813331306-cyber.github.io%2Fjavawithamit%2Fday-13-problem-02.html">Share on LinkedIn ↗</a></div>
+      </article>
+      </div>
+      <nav class="day-pagination" aria-label="Published challenge navigation"><a href="day-12.html" rel="prev">← Day 12</a><a href="index.html">Challenge home →</a></nav>
+    </div>
+  </main>
+  <footer class="site-footer"><div class="container footer-bottom"><span>© 2026 JavaWithAmit · Shubh Gupta</span><span>#JavaWithAmit</span></div></footer>
+</body>
+</html>
