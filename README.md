@@ -138,3 +138,6 @@ If the GitHub Pages URL changes, update `siteUrl` in `challenge-data.js`, canoni
 - Safe HTTP URL validation
 - No third-party runtime dependencies
 - GitHub Pages-compatible static files
+
+## Automatic daily updates
+Save solutions/Day15/Day15q1.java (and q2 when ready). Push the Java files; GitHub Actions runs node update-day.js before deployment. For local preview run the same command. Optional problem-1.json or problem-2.json beside the Java file supplies verified metadata (title, statement, topic, difficulty, approach, testCases, officialUrl). A nonempty Java class with main is treated as a submitted solution, not a verified correct answer. Never submit unfinished code. Status uses IST and refreshes in the browser.

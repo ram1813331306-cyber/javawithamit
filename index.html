@@ -250,6 +250,7 @@
             <div><span class="status-dot completed"></span><strong id="completed-count">0</strong><span>Completed</span></div>
             <div><span class="status-dot in-progress"></span><strong id="in-progress-count">0</strong><span>In progress</span></div>
             <div><span class="status-dot upcoming"></span><strong id="upcoming-count">100</strong><span>Upcoming</span></div>
+<div><span class="status-dot incomplete"></span><strong id="incomplete-count">0</strong><span>Incomplete</span></div>
           </div>
           <button class="reset-button" id="reset-progress" type="button">Reset progress</button>
         </div>
@@ -278,6 +279,7 @@
             <button class="filter-button" type="button" data-filter="completed" aria-pressed="false">Completed</button>
             <button class="filter-button" type="button" data-filter="in-progress" aria-pressed="false">In progress</button>
             <button class="filter-button" type="button" data-filter="upcoming" aria-pressed="false">Upcoming</button>
+<button class="filter-button" type="button" data-filter="incomplete" aria-pressed="false">Incomplete</button>
           </div>
           <p class="tracker-help">Tip: use the filters to view completed, in-progress, or upcoming days.</p>
         </div>
@@ -305,7 +307,7 @@
             <option value="all">All entries</option>
             <option value="completed">Completed</option>
             <option value="in-progress">In progress</option>
-            <option value="upcoming">Upcoming</option>
+            <option value="upcoming">Upcoming</option><option value="incomplete">Incomplete</option>
           </select>
           <select id="topic-filter" aria-label="Filter learning entries by Java topic">
             <option value="all">All Java topics</option>
@@ -445,6 +447,7 @@ System.out.println(name + " is learning Java.");</code></pre>
   </footer>
 
   <script src="challenge-data.js" defer></script>
+  <script src="day-status.js" defer></script>
   <script src="script.js" defer></script>
 </body>
 </html>

@@ -80,15 +80,7 @@ function showInitializationError(error) {
   main.prepend(errorPanel);
 }
 
-function getStatus(entry) {
-  if (entry.solvedProblems >= challengeData.problemsPerDay) {
-    return "completed";
-  }
-  if (entry.solvedProblems > 0) {
-    return "in-progress";
-  }
-  return "upcoming";
-}
+function getStatus(entry) { return window.JavaChallengeStatus.status(entry); }
 
 function statusLabel(status) {
   return status === "in-progress"
@@ -112,7 +104,7 @@ function calculateStreak() {
 }
 
 function calculateSummary() {
-  const counts = { completed: 0, "in-progress": 0, upcoming: 0 };
+  const counts = { completed: 0, "in-progress": 0, upcoming: 0, incomplete: 0 };
   let solvedProblems = 0;
 
   challengeData.entries.forEach((entry) => {
@@ -157,7 +149,7 @@ function createDayCards() {
       "aria-label",
       `Day ${entry.day}: ${statusLabel(status)}, ${entry.solvedProblems} of ${challengeData.problemsPerDay} problems solved${entry.day === nextDay ? ", next challenge" : ""}`
     );
-    card.innerHTML = `<span><strong>${entry.day}</strong><span>${statusLabel(status)}</span></span>`;
+    card.innerHTML = `<span><strong>${entry.day}</strong><span>${statusLabel(status)} · ${entry.solvedProblems*50}%</span></span>`;
     fragment.appendChild(card);
   });
 
@@ -182,6 +174,7 @@ function updateProgressSummary() {
   completedCount.textContent = String(summary.counts.completed);
   inProgressCount.textContent = String(summary.counts["in-progress"]);
   upcomingCount.textContent = String(summary.counts.upcoming);
+  document.getElementById("incomplete-count").textContent = String(summary.counts.incomplete);
 
   document.getElementById("dashboard-days").textContent =
     `${summary.counts.completed}/${challengeData.totalDays}`;
@@ -304,7 +297,7 @@ function problemCardHtml(problem, dayStatus, day) {
     : `Problem ${problem.number}`;
   const statement = problem.statement
     ? `<p>${escapeHtml(problem.statement)}</p>`
-    : `<p>${dayStatus === "upcoming" ? "Problem details pending." : "Completed problem — solution details unpublished."}</p>`;
+    : `<p>${dayStatus === "upcoming" ? "Problem details pending." : "Problem details pending."}</p>`;
   const approach = problem.approach
     ? detailBlockHtml("Approach", problem.approach)
     : "";
@@ -601,3 +594,7 @@ function initialize() {
 }
 
 initialize();
+
+let lastChallengeDay = window.JavaChallengeStatus.currentDay();
+function refreshChallengeDay(){const day=window.JavaChallengeStatus.currentDay();if(day===lastChallengeDay)return;lastChallengeDay=day;dayGrid.replaceChildren();createDayCards();updateProgressSummary();applyTrackerFilter(state.trackerFilter);renderJournal();}
+setInterval(refreshChallengeDay,1000);document.addEventListener("visibilitychange",refreshChallengeDay);

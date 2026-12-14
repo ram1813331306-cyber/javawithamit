@@ -2002,7 +2002,7 @@
     ]
   },
   "14": {
-    "solvedProblems": 0,
+    "solvedProblems": 2,
     "problems": [
       {
         "number": 27,
@@ -2017,7 +2017,10 @@
         "problemId": "JAVA100-D014-P01",
         "day": 14,
         "role": "",
-        "learned": "Learning objectives: nested loops; row and column coordinates; fixed inner-loop bounds; print versus println"
+        "learned": "Learning objectives: nested loops; row and column coordinates; fixed inner-loop bounds; print versus println",
+        "sourceCode": "package solutions.Day14;\r\n\r\nimport java.util.*;\r\n\r\npublic class Day14q1 {\r\n    public static void main(String[] args) {\r\n\r\n        Scanner sc = new Scanner(System.in);\r\n        int n = sc.nextInt();\r\n\r\n        for(int i = 1; i <= n; i++){\r\n            for(int j = 1;j <= n; j++){\r\n\r\n                System.out.print(\"*\");\r\n\r\n            }\r\n\r\n            System.out.println();\r\n\r\n        }\r\n\r\n        sc.close();\r\n\r\n    }\r\n\r\n    \r\n}\r\n",
+        "solutionPublished": true,
+        "githubUrl": "https://github.com/ram1813331306-cyber/javawithamit/blob/main/solutions/Day14/Day14q1.java"
       },
       {
         "number": 28,
@@ -2032,7 +2035,10 @@
         "problemId": "JAVA100-D014-P02",
         "day": 14,
         "role": "",
-        "learned": "Learning objectives: nested loops; row and column coordinates; boundary conditions; Boolean expressions; logical OR; logical AND; conditional printing"
+        "learned": "Learning objectives: nested loops; row and column coordinates; boundary conditions; Boolean expressions; logical OR; logical AND; conditional printing",
+        "sourceCode": "package solutions.Day14;\r\n\r\nimport java.util.*;\r\n\r\npublic class Day14q2 {\r\n    public static void main(String[] args) {\r\n\r\n        Scanner sc = new Scanner(System.in);\r\n        int n = sc.nextInt();\r\n\r\n        for(int row = 1; row <= n; row++){\r\n            for(int column = 1;column <= n; column++){\r\n\r\n                if (row == 1 || row == n || column == 1  || column == n) {\r\n                    System.out.print(\"*\");\r\n                }\r\n                else{\r\n                    System.out.print(\" \");\r\n                }\r\n            }\r\n\r\n            System.out.println();\r\n\r\n        }\r\n\r\n        sc.close();\r\n\r\n    }\r\n\r\n    \r\n}\r\n",
+        "solutionPublished": true,
+        "githubUrl": "https://github.com/ram1813331306-cyber/javawithamit/blob/main/solutions/Day14/Day14q2.java"
       }
     ]
   },

@@ -44,7 +44,7 @@
   </header>
   <main id="main-content" class="static-day-page">
     <div class="container" id="day-4">
-      <p class="eyebrow">Completed challenge · Day 4</p>
+      <p class="eyebrow"><span data-day-status="4" data-solved="2">Completed</span> · Day 4</p>
       <h1>The Twin Engines&#39; Performance Trial — Day 4, Problem 1 | JavaWithAmit</h1>
       <p class="static-day-summary">Problem 1 · <a href="day-04.html">View complete Day 4</a></p>
       <div class="problem-card-grid" style="grid-template-columns:minmax(0,1fr)">
@@ -90,5 +90,6 @@ public class Day4q1 {
     </div>
   </main>
   <footer class="site-footer"><div class="container footer-bottom"><span>© 2026 JavaWithAmit · Shubh Gupta</span><span>#JavaWithAmit</span></div></footer>
+<script src="day-status.js"></script><script>function refreshStatus(){const e=document.querySelector("[data-day-status]");const s=JavaChallengeStatus.status({day:Number(e.dataset.dayStatus),solvedProblems:Number(e.dataset.solved)});e.textContent=({"in-progress":"In Progress",completed:"Completed",upcoming:"Upcoming",incomplete:"Incomplete"})[s]+" · "+Number(e.dataset.solved)*50+"%";}refreshStatus();setInterval(refreshStatus,1000);</script>
 </body>
 </html>

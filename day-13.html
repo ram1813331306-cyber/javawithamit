@@ -44,9 +44,9 @@
   </header>
   <main id="main-content" class="static-day-page">
     <div class="container" id="day-13">
-      <p class="eyebrow">Completed challenge · Day 13</p>
+      <p class="eyebrow"><span data-day-status="13" data-solved="2">Completed</span> · Day 13</p>
       <h1>JavaWithAmit Day 13 — 100 Days of Java</h1>
-      <p class="static-day-summary">Two Java problem slots for this completed day. Verified solution details appear only when they are published.</p>
+      <p class="static-day-summary">Two Java problem slots for this day. Verified solution details appear only when they are published.</p>
       <div class="problem-card-grid">
 
       <article class="problem-card">
@@ -146,9 +146,10 @@ public class Day13q2 {
         <div class="problem-links"><a href="day-13-problem-02.html">Open individual problem ↗</a> <button class="share-button" type="button" onclick="navigator.clipboard.writeText('https://ram1813331306-cyber.github.io/javawithamit/day-13-problem-02.html').then(()=>this.textContent='Copied').catch(()=>window.prompt('Copy problem link','https://ram1813331306-cyber.github.io/javawithamit/day-13-problem-02.html'))">Copy problem link</button> <a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fram1813331306-cyber.github.io%2Fjavawithamit%2Fday-13-problem-02.html">Share on LinkedIn ↗</a></div>
       </article>
       </div>
-      <nav class="day-pagination" aria-label="Published challenge navigation"><a href="day-12.html" rel="prev">← Day 12</a><a href="index.html">Challenge home →</a></nav>
+      <nav class="day-pagination" aria-label="Published challenge navigation"><a href="day-12.html" rel="prev">← Day 12</a><a href="day-14.html" rel="next">Day 14 →</a></nav>
     </div>
   </main>
   <footer class="site-footer"><div class="container footer-bottom"><span>© 2026 JavaWithAmit · Shubh Gupta</span><span>#JavaWithAmit</span></div></footer>
+<script src="day-status.js"></script><script>function refreshStatus(){const e=document.querySelector("[data-day-status]");const s=JavaChallengeStatus.status({day:Number(e.dataset.dayStatus),solvedProblems:Number(e.dataset.solved)});e.textContent=({"in-progress":"In Progress",completed:"Completed",upcoming:"Upcoming",incomplete:"Incomplete"})[s]+" · "+Number(e.dataset.solved)*50+"%";}refreshStatus();setInterval(refreshStatus,1000);</script>
 </body>
 </html>

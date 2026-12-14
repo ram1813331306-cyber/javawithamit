@@ -114,9 +114,9 @@ function pageHtml(entry, index = null) {
   </header>
   <main id="main-content" class="static-day-page">
     <div class="container" id="day-${entry.day}">
-      <p class="eyebrow">Completed challenge · Day ${entry.day}</p>
+      <p class="eyebrow"><span data-day-status="${entry.day}" data-solved="${entry.solvedProblems}">${entry.solvedProblems === 2 ? "Completed" : "In Progress"}</span> · Day ${entry.day}</p>
       <h1>${escapeHtml(pageTitle)}</h1>
-      <p class="static-day-summary">${single ? `Problem ${index+1} · <a href="day-${day}.html">View complete Day ${entry.day}</a>` : "Two Java problem slots for this completed day. Verified solution details appear only when they are published."}</p>
+      <p class="static-day-summary">${single ? `Problem ${index+1} · <a href="day-${day}.html">View complete Day ${entry.day}</a>` : "Two Java problem slots for this day. Verified solution details appear only when they are published."}</p>
       <div class="problem-card-grid"${single ? ' style="grid-template-columns:minmax(0,1fr)"' : ""}>
 ${(single ? problemHtml(entry.problems[index],index,entry) : entry.problems.map((p,i)=>problemHtml(p,i,entry)).join("\n"))}
       </div>
@@ -124,6 +124,7 @@ ${(single ? problemHtml(entry.problems[index],index,entry) : entry.problems.map(
     </div>
   </main>
   <footer class="site-footer"><div class="container footer-bottom"><span>© ${new Date().getFullYear()} JavaWithAmit · Shubh Gupta</span><span>#JavaWithAmit</span></div></footer>
+<script src="day-status.js"></script><script>function refreshStatus(){const e=document.querySelector("[data-day-status]");const s=JavaChallengeStatus.status({day:Number(e.dataset.dayStatus),solvedProblems:Number(e.dataset.solved)});e.textContent=({"in-progress":"In Progress",completed:"Completed",upcoming:"Upcoming",incomplete:"Incomplete"})[s]+" · "+Number(e.dataset.solved)*50+"%";}refreshStatus();setInterval(refreshStatus,1000);</script>
 </body>
 </html>
 `;
