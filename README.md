@@ -1,6 +1,6 @@
-# JavaWithAmit — 100 Days of Java
+# Java With Shubh — 100 Days of Java & DSA
 
-Static participant website for **Shubh Gupta's** 100 Days of Java — Logic Building Challenge through **Code Tapasya**, mentored by **Amit Kumar Ghosh Sir**.
+Static participant website for **Shubh Gupta's** 100 Days of Java — Logic Building Challenge through **Code Tapasya**, mentored by **Amit Kumar Gosh Sir**.
 
 This is a personal learning journey, not the official Code Tapasya platform. The official challenge repository remains [XYZcoderr/code-tapasya](https://github.com/XYZcoderr/code-tapasya).
 
@@ -14,8 +14,8 @@ This is a personal learning journey, not the official Code Tapasya platform. The
 - `day-01.html` through `day-10.html` — static, crawlable completed-day pages
 - `assets/favicon.svg` — favicon
 - `assets/shubh-gupta-profile.svg` — profile illustration placeholder
-- `assets/java-with-amit-og.svg` — editable 1200×630 social image source
-- `assets/java-with-amit-og.png` — 1200×630 social sharing image
+- `assets/shubh-dev-og.png` — current social sharing thumbnail
+
 - `robots.txt` and `sitemap.xml` — crawler configuration
 
 ## Published challenge data

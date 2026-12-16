@@ -447,11 +447,11 @@ function fallbackCopy(text) {
 async function shareCompletedDay(day) {
   const dayNumber = String(day).padStart(2, "0");
   const url = `${challengeData.siteUrl}day-${dayNumber}.html#day-${day}`;
-  const text = `JavaWithAmit — completed Day ${day} of the 100 Days of Java — Logic Building Challenge by Shubh Gupta. #JavaWithAmit #DSAWithAmit #JAVAWithAmit #DSAChallenge #ProblemSolving #LeetCodeChallenge #DataStructuresAndAlgorithms`;
+  const text = `Java With Shubh — completed Day ${day} of the 100 Days of Java — Logic Building Challenge by Shubh Gupta. #JavaWithAmit #DSAWithAmit #JAVAWithAmit #DSAChallenge #ProblemSolving #LeetCodeChallenge #DataStructuresAndAlgorithms`;
 
   if (navigator.share) {
     try {
-      await navigator.share({ title: "JavaWithAmit", text, url });
+      await navigator.share({ title: "Java With Shubh", text, url });
       return;
     } catch (error) {
       console.warn("Native sharing failed; opening LinkedIn sharing.", error);

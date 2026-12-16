@@ -60,8 +60,8 @@ function pageHtml(entry, index = null) {
   const day = padDay(entry.day);
   const single = index !== null;
   const canonical = data.siteUrl + (single ? problemFilename(entry.day,index) : `day-${day}.html`);
-  const pageTitle = single ? `${entry.problems[index].title} — Day ${entry.day}, Problem ${index+1} | JavaWithAmit` : `JavaWithAmit Day ${entry.day} — 100 Days of Java`;
-  const description = single ? `Java solution and practice details for ${entry.problems[index].title}, Day ${entry.day}, Problem ${index+1} of JavaWithAmit.` : `Day ${entry.day} of Shubh Gupta's JavaWithAmit 100 Days of Java challenge. Completed; verified solution details are published only when available.`;
+  const pageTitle = single ? `${entry.problems[index].title} — Day ${entry.day}, Problem ${index+1} | Java With Shubh` : `Java With Shubh Day ${entry.day} — 100 Days of Java`;
+  const description = single ? `Java solution and practice details for ${entry.problems[index].title}, Day ${entry.day}, Problem ${index+1} of Java With Shubh.` : `Day ${entry.day} of Shubh Gupta's Java With Shubh 100 Days of Java challenge. Completed; verified solution details are published only when available.`;
   const previous = entry.day > 1 ? `<a href="day-${padDay(entry.day - 1)}.html" rel="prev">← Day ${entry.day - 1}</a>` : `<a href="index.html">← Challenge home</a>`;
   const nextEntry = publishedEntries.find((item) => item.day === entry.day + 1);
   const next = nextEntry
@@ -75,6 +75,8 @@ function pageHtml(entry, index = null) {
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#07111f">
   <meta name="description" content="${escapeHtml(description)}">
+  <meta name="author" content="Shubh Gupta">
+  <meta property="og:site_name" content="Java With Shubh">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="${canonical}">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
@@ -82,12 +84,12 @@ function pageHtml(entry, index = null) {
   <meta property="og:title" content="${escapeHtml(pageTitle)}">
   <meta property="og:description" content="${escapeHtml(description)}">
   <meta property="og:url" content="${canonical}">
-  <meta property="og:image" content="${data.siteUrl}assets/java-with-amit-og.png">
-  <meta property="og:image:alt" content="JavaWithAmit 100 Days of Java challenge">
+  <meta property="og:image" content="${data.siteUrl}assets/shubh-dev-og.png">
+  <meta property="og:image:alt" content="Java With Shubh 100 Days of Java challenge">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="${escapeHtml(pageTitle)}">
   <meta name="twitter:description" content="${escapeHtml(description)}">
-  <meta name="twitter:image" content="${data.siteUrl}assets/java-with-amit-og.png">
+  <meta name="twitter:image" content="${data.siteUrl}assets/shubh-dev-og.png">
   <title>${escapeHtml(pageTitle)} | Shubh Gupta</title>
   <link rel="stylesheet" href="style.css">
   <script type="application/ld+json">
@@ -108,7 +110,7 @@ function pageHtml(entry, index = null) {
   <a class="skip-link" href="#main-content">Skip to main content</a>
   <header class="site-header scrolled">
     <nav class="navbar container" aria-label="Primary navigation">
-      <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">&lt;/&gt;</span><span>Java With Amit</span></a>
+      <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">&lt;/&gt;</span><span>Java With Shubh</span></a>
       <div class="nav-menu static-menu"><a href="index.html#progress">Progress</a><a href="index.html#journal">Journal</a><a href="index.html#connect">Connect</a></div>
     </nav>
   </header>
@@ -123,7 +125,7 @@ ${(single ? problemHtml(entry.problems[index],index,entry) : entry.problems.map(
       <nav class="day-pagination" aria-label="Published challenge navigation">${previous}${next}</nav>
     </div>
   </main>
-  <footer class="site-footer"><div class="container footer-bottom"><span>© ${new Date().getFullYear()} JavaWithAmit · Shubh Gupta</span><span>#JavaWithAmit</span></div></footer>
+  <footer class="site-footer"><div class="container footer-bottom"><span>© ${new Date().getFullYear()} Java With Shubh · Shubh Gupta</span><span>Consistency Compounds.</span></div></footer>
 <script src="day-status.js"></script><script>function refreshStatus(){const e=document.querySelector("[data-day-status]");const s=JavaChallengeStatus.status({day:Number(e.dataset.dayStatus),solvedProblems:Number(e.dataset.solved)});e.textContent=({"in-progress":"In Progress",completed:"Completed",upcoming:"Upcoming",incomplete:"Incomplete"})[s]+" · "+Number(e.dataset.solved)*50+"%";}refreshStatus();setInterval(refreshStatus,1000);</script>
 </body>
 </html>
