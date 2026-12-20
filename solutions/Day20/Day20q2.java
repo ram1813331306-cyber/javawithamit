@@ -8,7 +8,7 @@ public class Day20q2 {
 
         int number = sc.nextInt();
 
-        while (number >= 10) {21
+        while (number >= 10) {
             int sum = 0;
             int remaining = number;
 
