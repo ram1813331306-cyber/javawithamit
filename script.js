@@ -271,6 +271,7 @@ function renderJournal(resetPage = true) {
         <span>Day ${entry.day} · ${escapeHtml(formatDate(entry.date))}</span>
         <div class="entry-actions">
           <strong>${statusLabel(status)} · ${entry.solvedProblems}/${challengeData.problemsPerDay} problems</strong>
+          ${entry.solvedProblems > 0 ? `<a class="share-button" href="day-${String(entry.day).padStart(2, "0")}.html">View Day ${entry.day} solutions</a>` : ""}
           ${status === "completed" ? `<button class="share-button" type="button" data-share-day="${entry.day}" aria-label="Share completed Day ${entry.day}">Share Day ${entry.day}</button>` : ""}
         </div>
       </header>
@@ -290,8 +291,10 @@ function renderJournal(resetPage = true) {
 }
 
 function problemCardHtml(problem, dayStatus, day) {
-  const problemUrl = challengeData.siteUrl + `day-${String(day).padStart(2,"0")}-problem-${String((problem.number-1)%2+1).padStart(2,"0")}.html`;
-  const shareLinks = problem.solutionPublished && problem.sourceCode ? `<div class="problem-links"><a href="${escapeHtml(problemUrl)}">Open individual problem ↗</a><button class="share-button" type="button" data-share-problem="${escapeHtml(problemUrl)}">Copy problem link</button><a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/sharing/share-offsite/?url=${encodeURIComponent(problemUrl)}">Share on LinkedIn ↗</a></div>` : "";
+  const relativeProblemUrl = `day-${String(day).padStart(2, "0")}-problem-${String((problem.number - 1) % 2 + 1).padStart(2, "0")}.html`;
+  const problemUrl = challengeData.siteUrl + relativeProblemUrl;
+  const linkTitle = problem.title ? escapeHtml(problem.title) : `Problem ${problem.number}`;
+  const shareLinks = problem.solutionPublished && problem.sourceCode ? `<div class="problem-links"><a href="${escapeHtml(relativeProblemUrl)}">${linkTitle} solution (Day ${day}) ↗</a><button class="share-button" type="button" data-share-problem="${escapeHtml(problemUrl)}">Copy problem link</button><a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/sharing/share-offsite/?url=${encodeURIComponent(problemUrl)}">Share on LinkedIn ↗</a></div>` : "";
   const title = problem.title
     ? escapeHtml(problem.title)
     : `Problem ${problem.number}`;
@@ -447,11 +450,11 @@ function fallbackCopy(text) {
 async function shareCompletedDay(day) {
   const dayNumber = String(day).padStart(2, "0");
   const url = `${challengeData.siteUrl}day-${dayNumber}.html#day-${day}`;
-  const text = `Java With Shubh — completed Day ${day} of the 100 Days of Java — Logic Building Challenge by Shubh Gupta. #JavaWithAmit #DSAWithAmit #JAVAWithAmit #DSAChallenge #ProblemSolving #LeetCodeChallenge #DataStructuresAndAlgorithms`;
+  const text = `JavaWithAmit — completed Day ${day} of the 100 Days Java Challenge by Shubh Gupta. #JavaWithAmit #DSAWithAmit #DSAChallenge #ProblemSolving #DataStructuresAndAlgorithms`;
 
   if (navigator.share) {
     try {
-      await navigator.share({ title: "Java With Shubh", text, url });
+      await navigator.share({ title: "JavaWithAmit", text, url });
       return;
     } catch (error) {
       console.warn("Native sharing failed; opening LinkedIn sharing.", error);
