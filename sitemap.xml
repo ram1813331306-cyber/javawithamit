@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://ram1813331306-cyber.github.io/javawithamit/</loc><lastmod>2026-12-14</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://ram1813331306-cyber.github.io/javawithamit/</loc><lastmod>2026-12-22</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>
   <url><loc>https://ram1813331306-cyber.github.io/javawithamit/day-01.html</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://ram1813331306-cyber.github.io/javawithamit/day-02.html</loc><lastmod>2026-12-02</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://ram1813331306-cyber.github.io/javawithamit/day-03.html</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
@@ -15,6 +15,14 @@
   <url><loc>https://ram1813331306-cyber.github.io/javawithamit/day-12.html</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://ram1813331306-cyber.github.io/javawithamit/day-13.html</loc><lastmod>2026-12-13</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://ram1813331306-cyber.github.io/javawithamit/day-14.html</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://ram1813331306-cyber.github.io/javawithamit/day-15.html</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://ram1813331306-cyber.github.io/javawithamit/day-16.html</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://ram1813331306-cyber.github.io/javawithamit/day-17.html</loc><lastmod>2026-12-17</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://ram1813331306-cyber.github.io/javawithamit/day-18.html</loc><lastmod>2026-12-18</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://ram1813331306-cyber.github.io/javawithamit/day-19.html</loc><lastmod>2026-12-19</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://ram1813331306-cyber.github.io/javawithamit/day-20.html</loc><lastmod>2026-12-20</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://ram1813331306-cyber.github.io/javawithamit/day-21.html</loc><lastmod>2026-12-21</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://ram1813331306-cyber.github.io/javawithamit/day-22.html</loc><lastmod>2026-12-22</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://ram1813331306-cyber.github.io/javawithamit/day-01-problem-01.html</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://ram1813331306-cyber.github.io/javawithamit/day-01-problem-02.html</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://ram1813331306-cyber.github.io/javawithamit/day-02-problem-01.html</loc><lastmod>2026-12-02</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
@@ -43,4 +51,20 @@
   <url><loc>https://ram1813331306-cyber.github.io/javawithamit/day-13-problem-02.html</loc><lastmod>2026-12-13</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://ram1813331306-cyber.github.io/javawithamit/day-14-problem-01.html</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://ram1813331306-cyber.github.io/javawithamit/day-14-problem-02.html</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://ram1813331306-cyber.github.io/javawithamit/day-15-problem-01.html</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://ram1813331306-cyber.github.io/javawithamit/day-15-problem-02.html</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://ram1813331306-cyber.github.io/javawithamit/day-16-problem-01.html</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://ram1813331306-cyber.github.io/javawithamit/day-16-problem-02.html</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://ram1813331306-cyber.github.io/javawithamit/day-17-problem-01.html</loc><lastmod>2026-12-17</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://ram1813331306-cyber.github.io/javawithamit/day-17-problem-02.html</loc><lastmod>2026-12-17</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://ram1813331306-cyber.github.io/javawithamit/day-18-problem-01.html</loc><lastmod>2026-12-18</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://ram1813331306-cyber.github.io/javawithamit/day-18-problem-02.html</loc><lastmod>2026-12-18</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://ram1813331306-cyber.github.io/javawithamit/day-19-problem-01.html</loc><lastmod>2026-12-19</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://ram1813331306-cyber.github.io/javawithamit/day-19-problem-02.html</loc><lastmod>2026-12-19</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://ram1813331306-cyber.github.io/javawithamit/day-20-problem-01.html</loc><lastmod>2026-12-20</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://ram1813331306-cyber.github.io/javawithamit/day-20-problem-02.html</loc><lastmod>2026-12-20</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://ram1813331306-cyber.github.io/javawithamit/day-21-problem-01.html</loc><lastmod>2026-12-21</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://ram1813331306-cyber.github.io/javawithamit/day-21-problem-02.html</loc><lastmod>2026-12-21</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://ram1813331306-cyber.github.io/javawithamit/day-22-problem-01.html</loc><lastmod>2026-12-22</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://ram1813331306-cyber.github.io/javawithamit/day-22-problem-02.html</loc><lastmod>2026-12-22</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
 </urlset>

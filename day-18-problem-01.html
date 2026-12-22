@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#07111f">
+  <meta name="description" content="JavaWithAmit Day 18 P1: The Museum&#39;s Number Scanner (Digit processing, Beginner). Java code &amp; notes by Shubh Gupta.">
+  <meta name="author" content="Shubh Gupta">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://ram1813331306-cyber.github.io/javawithamit/day-18-problem-01.html">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:site_name" content="JavaWithAmit">
+  <meta property="og:title" content="The Museum&#39;s Number Scanner – Day 18 | JavaWithAmit">
+  <meta property="og:description" content="JavaWithAmit Day 18 P1: The Museum&#39;s Number Scanner (Digit processing, Beginner). Java code &amp; notes by Shubh Gupta.">
+  <meta property="og:url" content="https://ram1813331306-cyber.github.io/javawithamit/day-18-problem-01.html">
+  <meta property="og:image" content="https://ram1813331306-cyber.github.io/javawithamit/assets/shubh-dev-og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="The Museum&#39;s Number Scanner – JavaWithAmit Day 18 Java solution by Shubh Gupta">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="The Museum&#39;s Number Scanner – Day 18 | JavaWithAmit">
+  <meta name="twitter:description" content="JavaWithAmit Day 18 P1: The Museum&#39;s Number Scanner (Digit processing, Beginner). Java code &amp; notes by Shubh Gupta.">
+  <meta name="twitter:url" content="https://ram1813331306-cyber.github.io/javawithamit/day-18-problem-01.html">
+  <meta name="twitter:image" content="https://ram1813331306-cyber.github.io/javawithamit/assets/shubh-dev-og.png">
+  <meta name="twitter:image:alt" content="The Museum&#39;s Number Scanner – JavaWithAmit Day 18 Java solution by Shubh Gupta">
+  <title>The Museum&#39;s Number Scanner – Day 18, Problem 1 | JavaWithAmit</title>
+  <link rel="stylesheet" href="style.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "TechArticle",
+      "@id": "https://ram1813331306-cyber.github.io/javawithamit/day-18-problem-01.html#article",
+      "url": "https://ram1813331306-cyber.github.io/javawithamit/day-18-problem-01.html",
+      "mainEntityOfPage": "https://ram1813331306-cyber.github.io/javawithamit/day-18-problem-01.html",
+      "headline": "The Museum's Number Scanner – Day 18 | JavaWithAmit",
+      "name": "The Museum's Number Scanner – Day 18, Problem 1 | JavaWithAmit",
+      "description": "JavaWithAmit Day 18 P1: The Museum's Number Scanner (Digit processing, Beginner). Java code & notes by Shubh Gupta.",
+      "inLanguage": "en",
+      "programmingLanguage": "Java",
+      "datePublished": "2026-12-18",
+      "articleSection": "Digit processing",
+      "image": "https://ram1813331306-cyber.github.io/javawithamit/assets/shubh-dev-og.png",
+      "isPartOf": {
+        "@id": "https://ram1813331306-cyber.github.io/javawithamit/#website"
+      },
+      "author": {
+        "@id": "https://ram1813331306-cyber.github.io/javawithamit/#shubh-gupta"
+      },
+      "publisher": {
+        "@id": "https://ram1813331306-cyber.github.io/javawithamit/#shubh-gupta"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://ram1813331306-cyber.github.io/javawithamit/#shubh-gupta",
+      "name": "Shubh Gupta",
+      "url": "https://ram1813331306-cyber.github.io/javawithamit/",
+      "sameAs": [
+        "https://www.linkedin.com/in/shubh-gupta-001883396/",
+        "https://github.com/ram1813331306-cyber"
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://ram1813331306-cyber.github.io/javawithamit/day-18-problem-01.html#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "JavaWithAmit",
+          "item": "https://ram1813331306-cyber.github.io/javawithamit/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Day 18: Digit processing",
+          "item": "https://ram1813331306-cyber.github.io/javawithamit/day-18.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "The Museum's Number Scanner",
+          "item": "https://ram1813331306-cyber.github.io/javawithamit/day-18-problem-01.html"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header class="site-header scrolled">
+    <nav class="navbar container" aria-label="Primary navigation">
+      <a class="brand" href="index.html" aria-label="JavaWithAmit home"><span class="brand-mark" aria-hidden="true">&lt;/&gt;</span><span>JavaWithAmit</span></a>
+      <div class="nav-menu static-menu"><a href="index.html#progress">Progress</a><a href="index.html#journal">Journal</a><a href="index.html#connect">Connect</a></div>
+    </nav>
+  </header>
+  <main id="main-content" class="static-day-page">
+    <div class="container" id="day-18">
+      <p class="eyebrow"><span data-day-status="18" data-solved="2">Completed</span> · Day 18</p>
+      <h1>The Museum&#39;s Number Scanner — JavaWithAmit Day 18</h1>
+      <p class="static-day-summary">Problem 1 of the JavaWithAmit 100 Days Java Challenge by Shubh Gupta · <a href="day-18.html">View complete Day 18</a> · <a href="index.html">Back to JavaWithAmit</a></p>
+      <div class="problem-card-grid" style="grid-template-columns:minmax(0,1fr)">
+
+      <article class="problem-card">
+        <h2>The Museum&#39;s Number Scanner</h2>
+        <div class="problem-meta"><span class="meta-badge"><b>Problem ID</b> JAVA100-D018-P01</span><span class="meta-badge"><b>Day</b> 18</span><span class="meta-badge"><b>Topic</b> Digit processing</span><span class="meta-badge"><b>Difficulty</b> Beginner</span></div>
+        <p>Original problem statement, constraints and examples: see the official problem link below.</p>
+        <p class="publication-state">Solution published</p>
+        
+        <div class="code-label">Java source code</div><button class="copy-button" type="button" onclick="navigator.clipboard.writeText(this.nextElementSibling.innerText).then(()=>this.textContent='Copied').catch(()=>this.textContent='Select code to copy')">Copy code</button><pre><code>package solutions.Day18;
+
+public class Day18q1 {
+    public static void main(String[] args) {
+        
+        int n = 5;
+
+        for (int i = 1; i &lt;= n; i++) {
+            for (int j = 1; j &lt;= n-i; j++) {
+                System.out.print(&quot; &quot;);
+            }
+
+                for (int K = 1; K &lt;= 2*i-1; K++) {
+                    System.out.print(&quot;*&quot;);    
+                }
+                
+
+                System.out.println();
+            }
+
+            
+
+        }
+    }
+
+
+</code></pre>
+        <div class="code-label">Sample input</div><pre><code>5082</code></pre>
+        <div class="code-label">Sample output</div><pre><code>4</code></pre>
+        <p><a href="https://github.com/XYZcoderr/code-tapasya/blob/main/100-days-java-logic-building/challenges/day-018/problem-01-museums-number-scanner/1-question.md" target="_blank" rel="noopener noreferrer">Official problem ↗</a></p>
+        <details><summary>Official test cases (8)</summary><div class="detail-block"><p>Test 1 · Not run</p><p>Input</p><pre><code>5082</code></pre><p>Expected output</p><pre><code>4</code></pre></div><div class="detail-block"><p>Test 2 · Not run</p><p>Input</p><pre><code>-730</code></pre><p>Expected output</p><pre><code>3</code></pre></div><div class="detail-block"><p>Test 3 · Not run</p><p>Input</p><pre><code>0</code></pre><p>Expected output</p><pre><code>1</code></pre></div><div class="detail-block"><p>Test 4 · Not run</p><p>Input</p><pre><code>7</code></pre><p>Expected output</p><pre><code>1</code></pre></div><div class="detail-block"><p>Test 5 · Not run</p><p>Input</p><pre><code>-9</code></pre><p>Expected output</p><pre><code>1</code></pre></div><div class="detail-block"><p>Test 6 · Not run</p><p>Input</p><pre><code>100000</code></pre><p>Expected output</p><pre><code>6</code></pre></div><div class="detail-block"><p>Test 7 · Not run</p><p>Input</p><pre><code>2147483647</code></pre><p>Expected output</p><pre><code>10</code></pre></div><div class="detail-block"><p>Test 8 · Not run</p><p>Input</p><pre><code>-2147483648</code></pre><p>Expected output</p><pre><code>10</code></pre></div></details>
+        
+        <div class="detail-block"><span>Key Learnings</span><p>Learning objectives: integer division; while loop; digit counting; zero edge case; signed integer handling</p></div>
+        <p><a href="https://github.com/ram1813331306-cyber/javawithamit/blob/main/solutions/Day18/Day18q1.java" target="_blank" rel="noopener noreferrer">GitHub solution ↗</a></p>
+        <div class="problem-links"><a href="index.html">← JavaWithAmit Home</a> <button class="share-button" type="button" onclick="navigator.clipboard.writeText('https://ram1813331306-cyber.github.io/javawithamit/day-18-problem-01.html').then(()=>this.textContent='Copied').catch(()=>window.prompt('Copy problem link','https://ram1813331306-cyber.github.io/javawithamit/day-18-problem-01.html'))">Copy problem link</button> <a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fram1813331306-cyber.github.io%2Fjavawithamit%2Fday-18-problem-01.html">Share on LinkedIn ↗</a></div>
+      </article>
+      </div>
+      <nav class="day-pagination" aria-label="Published challenge navigation"><a href="day-18.html">← Back to Day 18: Digit processing</a><a href="day-18-problem-02.html">Day 18 Problem 2: The Deep-Space Telemetry Decoder →</a></nav>
+    </div>
+  </main>
+  <footer class="site-footer"><div class="container footer-bottom"><span>© 2026 JavaWithAmit · Shubh Gupta</span><span>Guided by Amit Kumar Gosh Sir</span></div></footer>
+<script src="day-status.js"></script><script>function refreshStatus(){const e=document.querySelector("[data-day-status]");const s=JavaChallengeStatus.status({day:Number(e.dataset.dayStatus),solvedProblems:Number(e.dataset.solved)});e.textContent=({"in-progress":"In Progress",completed:"Completed",upcoming:"Upcoming",incomplete:"Incomplete"})[s]+" · "+Number(e.dataset.solved)*50+"%";}refreshStatus();setInterval(refreshStatus,1000);</script>
+</body>
+</html>

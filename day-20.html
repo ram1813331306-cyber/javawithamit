@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#07111f">
+  <meta name="description" content="JavaWithAmit Day 20: The Meteorologist&#39;s Digital Tally &amp; The Satellite&#39;s Signal Stabilizer (Loop invariants). Completed Java solutions by Shubh Gupta.">
+  <meta name="author" content="Shubh Gupta">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://ram1813331306-cyber.github.io/javawithamit/day-20.html">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:site_name" content="JavaWithAmit">
+  <meta property="og:title" content="JavaWithAmit Day 20: Loop invariants">
+  <meta property="og:description" content="JavaWithAmit Day 20: The Meteorologist&#39;s Digital Tally &amp; The Satellite&#39;s Signal Stabilizer (Loop invariants). Completed Java solutions by Shubh Gupta.">
+  <meta property="og:url" content="https://ram1813331306-cyber.github.io/javawithamit/day-20.html">
+  <meta property="og:image" content="https://ram1813331306-cyber.github.io/javawithamit/assets/shubh-dev-og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="JavaWithAmit Day 20 – Loop invariants by Shubh Gupta">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="JavaWithAmit Day 20: Loop invariants">
+  <meta name="twitter:description" content="JavaWithAmit Day 20: The Meteorologist&#39;s Digital Tally &amp; The Satellite&#39;s Signal Stabilizer (Loop invariants). Completed Java solutions by Shubh Gupta.">
+  <meta name="twitter:url" content="https://ram1813331306-cyber.github.io/javawithamit/day-20.html">
+  <meta name="twitter:image" content="https://ram1813331306-cyber.github.io/javawithamit/assets/shubh-dev-og.png">
+  <meta name="twitter:image:alt" content="JavaWithAmit Day 20 – Loop invariants by Shubh Gupta">
+  <title>JavaWithAmit Day 20: Loop invariants | Shubh Gupta</title>
+  <link rel="stylesheet" href="style.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://ram1813331306-cyber.github.io/javawithamit/day-20.html#webpage",
+      "url": "https://ram1813331306-cyber.github.io/javawithamit/day-20.html",
+      "name": "JavaWithAmit Day 20: Loop invariants | Shubh Gupta",
+      "description": "JavaWithAmit Day 20: The Meteorologist's Digital Tally & The Satellite's Signal Stabilizer (Loop invariants). Completed Java solutions by Shubh Gupta.",
+      "inLanguage": "en",
+      "datePublished": "2026-12-20",
+      "isPartOf": {
+        "@id": "https://ram1813331306-cyber.github.io/javawithamit/#website"
+      },
+      "author": {
+        "@id": "https://ram1813331306-cyber.github.io/javawithamit/#shubh-gupta"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://ram1813331306-cyber.github.io/javawithamit/#shubh-gupta",
+      "name": "Shubh Gupta",
+      "url": "https://ram1813331306-cyber.github.io/javawithamit/",
+      "sameAs": [
+        "https://www.linkedin.com/in/shubh-gupta-001883396/",
+        "https://github.com/ram1813331306-cyber"
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://ram1813331306-cyber.github.io/javawithamit/day-20.html#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "JavaWithAmit",
+          "item": "https://ram1813331306-cyber.github.io/javawithamit/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Day 20: Loop invariants",
+          "item": "https://ram1813331306-cyber.github.io/javawithamit/day-20.html"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header class="site-header scrolled">
+    <nav class="navbar container" aria-label="Primary navigation">
+      <a class="brand" href="index.html" aria-label="JavaWithAmit home"><span class="brand-mark" aria-hidden="true">&lt;/&gt;</span><span>JavaWithAmit</span></a>
+      <div class="nav-menu static-menu"><a href="index.html#progress">Progress</a><a href="index.html#journal">Journal</a><a href="index.html#connect">Connect</a></div>
+    </nav>
+  </header>
+  <main id="main-content" class="static-day-page">
+    <div class="container" id="day-20">
+      <p class="eyebrow"><span data-day-status="20" data-solved="2">Completed</span> · Day 20</p>
+      <h1>JavaWithAmit Day 20: Loop invariants</h1>
+      <p class="static-day-summary">Daily Java solutions from the JavaWithAmit 100 Days Java Challenge by Shubh Gupta, mentored by Amit Kumar Gosh Sir.</p>
+      <div class="problem-card-grid">
+
+      <article class="problem-card">
+        <h2>The Meteorologist&#39;s Digital Tally</h2>
+        <div class="problem-meta"><span class="meta-badge"><b>Problem ID</b> JAVA100-D020-P01</span><span class="meta-badge"><b>Day</b> 20</span><span class="meta-badge"><b>Topic</b> Loop invariants</span><span class="meta-badge"><b>Difficulty</b> Beginner</span></div>
+        <p>Original problem statement, constraints and examples: see the official problem link below.</p>
+        <p class="publication-state">Solution published</p>
+        
+        <div class="code-label">Java source code</div><button class="copy-button" type="button" onclick="navigator.clipboard.writeText(this.nextElementSibling.innerText).then(()=>this.textContent='Copied').catch(()=>this.textContent='Select code to copy')">Copy code</button><pre><code>package solutions.Day20;
+
+import java.util.Scanner;
+
+public class Day20q1 {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        int number = sc.nextInt();
+        int sum = 0;
+
+        while (number &gt; 0) {
+            int digit = number % 10;
+            sum = sum + digit;
+            number = number / 10;
+        }
+
+        System.out.println(sum);
+        sc.close();
+    }
+}
+        
+    </code></pre>
+        <div class="code-label">Sample input</div><pre><code>0</code></pre>
+        <div class="code-label">Sample output</div><pre><code>0</code></pre>
+        <p><a href="https://github.com/XYZcoderr/code-tapasya/blob/main/100-days-java-logic-building/challenges/day-020/problem-01-meteorologists-digital-tally/1-question.md" target="_blank" rel="noopener noreferrer">Official problem ↗</a></p>
+        <details><summary>Official test cases (10)</summary><div class="detail-block"><p>Test 1 · Not run</p><p>Input</p><pre><code>0</code></pre><p>Expected output</p><pre><code>0</code></pre></div><div class="detail-block"><p>Test 2 · Not run</p><p>Input</p><pre><code>1</code></pre><p>Expected output</p><pre><code>1</code></pre></div><div class="detail-block"><p>Test 3 · Not run</p><p>Input</p><pre><code>9</code></pre><p>Expected output</p><pre><code>9</code></pre></div><div class="detail-block"><p>Test 4 · Not run</p><p>Input</p><pre><code>10</code></pre><p>Expected output</p><pre><code>1</code></pre></div><div class="detail-block"><p>Test 5 · Not run</p><p>Input</p><pre><code>10000</code></pre><p>Expected output</p><pre><code>1</code></pre></div><div class="detail-block"><p>Test 6 · Not run</p><p>Input</p><pre><code>58304</code></pre><p>Expected output</p><pre><code>20</code></pre></div><div class="detail-block"><p>Test 7 · Not run</p><p>Input</p><pre><code>70009</code></pre><p>Expected output</p><pre><code>16</code></pre></div><div class="detail-block"><p>Test 8 · Not run</p><p>Input</p><pre><code>999</code></pre><p>Expected output</p><pre><code>27</code></pre></div><div class="detail-block"><p>Test 9 · Not run</p><p>Input</p><pre><code>2147483647</code></pre><p>Expected output</p><pre><code>46</code></pre></div><div class="detail-block"><p>Test 10 · Not run</p><p>Input</p><pre><code>1000000000</code></pre><p>Expected output</p><pre><code>1</code></pre></div></details>
+        
+        
+        <p><a href="https://github.com/ram1813331306-cyber/javawithamit/blob/main/solutions/Day20/Day20q1.java" target="_blank" rel="noopener noreferrer">GitHub solution ↗</a></p>
+        <div class="problem-links"><a href="day-20-problem-01.html">View The Meteorologist&#39;s Digital Tally solution ↗</a> <button class="share-button" type="button" onclick="navigator.clipboard.writeText('https://ram1813331306-cyber.github.io/javawithamit/day-20-problem-01.html').then(()=>this.textContent='Copied').catch(()=>window.prompt('Copy problem link','https://ram1813331306-cyber.github.io/javawithamit/day-20-problem-01.html'))">Copy problem link</button> <a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fram1813331306-cyber.github.io%2Fjavawithamit%2Fday-20-problem-01.html">Share on LinkedIn ↗</a></div>
+      </article>
+
+      <article class="problem-card">
+        <h2>The Satellite&#39;s Signal Stabilizer</h2>
+        <div class="problem-meta"><span class="meta-badge"><b>Problem ID</b> JAVA100-D020-P02</span><span class="meta-badge"><b>Day</b> 20</span><span class="meta-badge"><b>Topic</b> Loop invariants</span><span class="meta-badge"><b>Difficulty</b> Beginner To Intermediate</span></div>
+        <p>Original problem statement, constraints and examples: see the official problem link below.</p>
+        <p class="publication-state">Solution published</p>
+        
+        <div class="code-label">Java source code</div><button class="copy-button" type="button" onclick="navigator.clipboard.writeText(this.nextElementSibling.innerText).then(()=>this.textContent='Copied').catch(()=>this.textContent='Select code to copy')">Copy code</button><pre><code>package solutions.Day20;
+
+import java.util.Scanner;
+
+public class Day20q2 {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        int number = sc.nextInt();
+
+        while (number &gt;= 10) {
+            int sum = 0;
+            int remaining = number;
+
+            while (remaining &gt; 0) {
+                int digit = remaining % 10;
+                sum = sum + digit;
+                remaining = remaining / 10;
+            }
+
+            number = sum;
+        }
+
+        System.out.println(number);
+        
+        sc.close();
+    }
+}
+
+    
+
+</code></pre>
+        <div class="code-label">Sample input</div><pre><code>0</code></pre>
+        <div class="code-label">Sample output</div><pre><code>0</code></pre>
+        <p><a href="https://github.com/XYZcoderr/code-tapasya/blob/main/100-days-java-logic-building/challenges/day-020/problem-02-satellites-signal-stabilizer/1-question.md" target="_blank" rel="noopener noreferrer">Official problem ↗</a></p>
+        <details><summary>Official test cases (10)</summary><div class="detail-block"><p>Test 1 · Not run</p><p>Input</p><pre><code>0</code></pre><p>Expected output</p><pre><code>0</code></pre></div><div class="detail-block"><p>Test 2 · Not run</p><p>Input</p><pre><code>1</code></pre><p>Expected output</p><pre><code>1</code></pre></div><div class="detail-block"><p>Test 3 · Not run</p><p>Input</p><pre><code>9</code></pre><p>Expected output</p><pre><code>9</code></pre></div><div class="detail-block"><p>Test 4 · Not run</p><p>Input</p><pre><code>10</code></pre><p>Expected output</p><pre><code>1</code></pre></div><div class="detail-block"><p>Test 5 · Not run</p><p>Input</p><pre><code>99</code></pre><p>Expected output</p><pre><code>9</code></pre></div><div class="detail-block"><p>Test 6 · Not run</p><p>Input</p><pre><code>100</code></pre><p>Expected output</p><pre><code>1</code></pre></div><div class="detail-block"><p>Test 7 · Not run</p><p>Input</p><pre><code>456</code></pre><p>Expected output</p><pre><code>6</code></pre></div><div class="detail-block"><p>Test 8 · Not run</p><p>Input</p><pre><code>9875</code></pre><p>Expected output</p><pre><code>2</code></pre></div><div class="detail-block"><p>Test 9 · Not run</p><p>Input</p><pre><code>1999</code></pre><p>Expected output</p><pre><code>1</code></pre></div><div class="detail-block"><p>Test 10 · Not run</p><p>Input</p><pre><code>2147483647</code></pre><p>Expected output</p><pre><code>1</code></pre></div></details>
+        
+        
+        <p><a href="https://github.com/ram1813331306-cyber/javawithamit/blob/main/solutions/Day20/Day20q2.java" target="_blank" rel="noopener noreferrer">GitHub solution ↗</a></p>
+        <div class="problem-links"><a href="day-20-problem-02.html">View The Satellite&#39;s Signal Stabilizer solution ↗</a> <button class="share-button" type="button" onclick="navigator.clipboard.writeText('https://ram1813331306-cyber.github.io/javawithamit/day-20-problem-02.html').then(()=>this.textContent='Copied').catch(()=>window.prompt('Copy problem link','https://ram1813331306-cyber.github.io/javawithamit/day-20-problem-02.html'))">Copy problem link</button> <a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fram1813331306-cyber.github.io%2Fjavawithamit%2Fday-20-problem-02.html">Share on LinkedIn ↗</a></div>
+      </article>
+      </div>
+      <nav class="day-pagination" aria-label="Published challenge navigation"><a href="day-19.html" rel="prev">← Day 19: Repeated transformations</a><a href="day-21.html" rel="next">Day 21: Java Practice Solutions →</a></nav>
+    </div>
+  </main>
+  <footer class="site-footer"><div class="container footer-bottom"><span>© 2026 JavaWithAmit · Shubh Gupta</span><span>Guided by Amit Kumar Gosh Sir</span></div></footer>
+<script src="day-status.js"></script><script>function refreshStatus(){const e=document.querySelector("[data-day-status]");const s=JavaChallengeStatus.status({day:Number(e.dataset.dayStatus),solvedProblems:Number(e.dataset.solved)});e.textContent=({"in-progress":"In Progress",completed:"Completed",upcoming:"Upcoming",incomplete:"Incomplete"})[s]+" · "+Number(e.dataset.solved)*50+"%";}refreshStatus();setInterval(refreshStatus,1000);</script>
+</body>
+</html>

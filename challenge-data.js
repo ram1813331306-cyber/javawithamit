@@ -2043,7 +2043,7 @@
     ]
   },
   "15": {
-    "solvedProblems": 0,
+    "solvedProblems": 2,
     "problems": [
       {
         "number": 29,
@@ -2058,7 +2058,10 @@
         "problemId": "JAVA100-D015-P01",
         "day": 15,
         "role": "",
-        "learned": "Learning objectives: nested loops; row-dependent loop bounds; row-based values; separators in formatted output; arithmetic series"
+        "learned": "Learning objectives: nested loops; row-dependent loop bounds; row-based values; separators in formatted output; arithmetic series",
+        "sourceCode": "import java.util.Scanner;\r\n\r\npublic class Day15q1 {\r\n    public static void main(String[] args) {\r\n        Scanner scanner = new Scanner(System.in);\r\n\r\n        int n = scanner.nextInt();\r\n\r\n        for (int row = 1; row <= n; row++) {\r\n            for (int count = 1; count <= row; count++) {\r\n                if (count > 1) {\r\n                    System.out.print(\" \");\r\n                }\r\n                System.out.print(row);\r\n            }\r\n            System.out.println();\r\n        }\r\n\r\n        scanner.close();\r\n    }\r\n}",
+        "solutionPublished": true,
+        "githubUrl": "https://github.com/ram1813331306-cyber/javawithamit/blob/main/solutions/Day15/Day15q1.java"
       },
       {
         "number": 30,
@@ -2073,12 +2076,15 @@
         "problemId": "JAVA100-D015-P02",
         "day": 15,
         "role": "",
-        "learned": "Learning objectives: nested loops; row-dependent loop bounds; running counter; state preservation across iterations; sequence generation; separators in formatted output"
+        "learned": "Learning objectives: nested loops; row-dependent loop bounds; running counter; state preservation across iterations; sequence generation; separators in formatted output",
+        "sourceCode": "import java.util.Scanner;\r\n\r\npublic class Day15q2 {\r\n    public static void main(String[] args) {\r\n        Scanner scanner = new Scanner(System.in);\r\n\r\n        int n = scanner.nextInt();\r\n        int number = 1;\r\n\r\n        for (int row = 1; row <= n; row++) {\r\n            for (int count = 1; count <= row; count++) {\r\n                if (count > 1) {\r\n                    System.out.print(\" \");\r\n                }\r\n                System.out.print(number);\r\n                number++;\r\n            }\r\n            System.out.println();\r\n        }\r\n\r\n        scanner.close();\r\n    }\r\n}",
+        "solutionPublished": true,
+        "githubUrl": "https://github.com/ram1813331306-cyber/javawithamit/blob/main/solutions/Day15/Day15q2.java"
       }
     ]
   },
   "16": {
-    "solvedProblems": 0,
+    "solvedProblems": 2,
     "problems": [
       {
         "number": 31,
@@ -2093,7 +2099,10 @@
         "problemId": "JAVA100-D016-P01",
         "day": 16,
         "role": "",
-        "learned": "Learning objectives: nested loops; centered patterns; leading spaces; odd-number sequence; row-dependent loop bounds"
+        "learned": "Learning objectives: nested loops; centered patterns; leading spaces; odd-number sequence; row-dependent loop bounds",
+        "sourceCode": "package solutions.Day16;\r\n\r\nimport java.util.Scanner;\r\n\r\npublic class Day16q1 {\r\n\r\n    public static void main(String[] args) {\r\n        Scanner scanner = new Scanner(System.in);\r\n\r\n        int n = scanner.nextInt();\r\n\r\n        for (int row = 1; row <= n; row++) {\r\n            for (int space = 1; space <= n - row; space++) {\r\n                System.out.print(\" \");\r\n            }\r\n\r\n            for (int star = 1; star <= 2 * row - 1; star++) {\r\n                System.out.print(\"*\");\r\n            }\r\n\r\n            System.out.println();\r\n        }\r\n\r\n        scanner.close();\r\n    }\r\n}\r\n    \r\n",
+        "solutionPublished": true,
+        "githubUrl": "https://github.com/ram1813331306-cyber/javawithamit/blob/main/solutions/Day16/Day16q1.java"
       },
       {
         "number": 32,
@@ -2108,12 +2117,15 @@
         "problemId": "JAVA100-D016-P02",
         "day": 16,
         "role": "",
-        "learned": "Learning objectives: nested loops; centered patterns; symmetry; increasing and decreasing loop counters; mirrored phases; leading spaces"
+        "learned": "Learning objectives: nested loops; centered patterns; symmetry; increasing and decreasing loop counters; mirrored phases; leading spaces",
+        "sourceCode": "package solutions.Day16;\r\n\r\nimport java.util.Scanner;\r\npublic class Day16q2 {\r\n    public static void main(String[] args) {\r\n        Scanner scanner = new Scanner(System.in);\r\n\r\n        int n = scanner.nextInt();\r\n\r\n        for (int row = 1; row <= n; row++) {\r\n            for (int space = 1; space <= n - row; space++) {\r\n                System.out.print(\" \");\r\n            }\r\n\r\n            for (int star = 1; star <= 2 * row - 1; star++) {\r\n                System.out.print(\"*\");\r\n            }\r\n\r\n            System.out.println();\r\n        }\r\n\r\n        for (int row = n - 1; row >= 1; row--) {\r\n            for (int space = 1; space <= n - row; space++) {\r\n                System.out.print(\" \");\r\n            }\r\n\r\n            for (int star = 1; star <= 2 * row - 1; star++) {\r\n                System.out.print(\"*\");\r\n            }\r\n\r\n            System.out.println();\r\n        }\r\n\r\n        scanner.close();\r\n    }\r\n}\r\n    \r\n",
+        "solutionPublished": true,
+        "githubUrl": "https://github.com/ram1813331306-cyber/javawithamit/blob/main/solutions/Day16/Day16q2.java"
       }
     ]
   },
   "17": {
-    "solvedProblems": 0,
+    "solvedProblems": 2,
     "problems": [
       {
         "number": 33,
@@ -2128,7 +2140,10 @@
         "problemId": "JAVA100-D017-P01",
         "day": 17,
         "role": "",
-        "learned": "Learning objectives: nested loops; row and column coordinates; even and odd numbers; remainder operator; coordinate parity; conditional printing"
+        "learned": "Learning objectives: nested loops; row and column coordinates; even and odd numbers; remainder operator; coordinate parity; conditional printing",
+        "sourceCode": "package solutions.Day17;\r\n\r\nimport java.util.Scanner;\r\n\r\npublic class Day17q1 {\r\n    public static void main(String[] args) {\r\n\r\n        Scanner sc = new Scanner(System.in);\r\n        int n = sc.nextInt();\r\n\r\n        for (int i = 1; i <= n; i++) {\r\n            for (int j = 1; j <= n; j++) {\r\n\r\n                if ((i + j) % 2 == 0) {\r\n                    System.out.print(\"X\");\r\n                } else {\r\n                    System.out.print(\"O\");\r\n                }\r\n            }\r\n            System.out.println();\r\n        }\r\n\r\n        sc.close();\r\n    }\r\n}",
+        "solutionPublished": true,
+        "githubUrl": "https://github.com/ram1813331306-cyber/javawithamit/blob/main/solutions/Day17/Day17q1.java"
       },
       {
         "number": 34,
@@ -2143,12 +2158,15 @@
         "problemId": "JAVA100-D017-P02",
         "day": 17,
         "role": "",
-        "learned": "Learning objectives: nested loops; rectangular grids; independent row and column bounds; coordinate parity; remainder operator; conditional printing"
+        "learned": "Learning objectives: nested loops; rectangular grids; independent row and column bounds; coordinate parity; remainder operator; conditional printing",
+        "sourceCode": "package solutions.Day17;*\r\n\r\nimport java.util.Scanner;\r\n\r\npublic class Day17q2 {\r\n    public static void main(String[] args) {\r\n\r\n        Scanner sc = new Scanner(System.in);\r\n\r\n        int r = sc.nextInt();\r\n        int c = sc.nextInt();\r\n\r\n        for (int i = 1; i <= r; i++) {\r\n            for (int j = 1; j <= c; j++) {\r\n\r\n                if ((i + j) % 2 == 0) {\r\n                    System.out.print(\"A\");\r\n                } else {\r\n                    System.out.print(\"S\");\r\n                }\r\n            }\r\n            System.out.println();\r\n        }\r\n\r\n        sc.close();\r\n    }\r\n}",
+        "solutionPublished": true,
+        "githubUrl": "https://github.com/ram1813331306-cyber/javawithamit/blob/main/solutions/Day17/Day17q2.java"
       }
     ]
   },
   "18": {
-    "solvedProblems": 0,
+    "solvedProblems": 2,
     "problems": [
       {
         "number": 35,
@@ -2196,7 +2214,10 @@
         "problemId": "JAVA100-D018-P01",
         "day": 18,
         "role": "",
-        "learned": "Learning objectives: integer division; while loop; digit counting; zero edge case; signed integer handling"
+        "learned": "Learning objectives: integer division; while loop; digit counting; zero edge case; signed integer handling",
+        "sourceCode": "package solutions.Day18;\r\n\r\npublic class Day18q1 {\r\n    public static void main(String[] args) {\r\n        \r\n        int n = 5;\r\n\r\n        for (int i = 1; i <= n; i++) {\r\n            for (int j = 1; j <= n-i; j++) {\r\n                System.out.print(\" \");\r\n            }\r\n\r\n                for (int K = 1; K <= 2*i-1; K++) {\r\n                    System.out.print(\"*\");    \r\n                }\r\n                \r\n\r\n                System.out.println();\r\n            }\r\n\r\n            \r\n\r\n        }\r\n    }\r\n\r\n\r\n",
+        "solutionPublished": true,
+        "githubUrl": "https://github.com/ram1813331306-cyber/javawithamit/blob/main/solutions/Day18/Day18q1.java"
       },
       {
         "number": 36,
@@ -2244,12 +2265,15 @@
         "problemId": "JAVA100-D018-P02",
         "day": 18,
         "role": "",
-        "learned": "Learning objectives: integer division; while loop; digit counting; zero edge case; signed integer handling"
+        "learned": "Learning objectives: integer division; while loop; digit counting; zero edge case; signed integer handling",
+        "sourceCode": "package solutions.Day18;\r\n\r\nimport java.util.Scanner;\r\n\r\npublic class Day18q2 {\r\n    public static void main(String[] args) {\r\n        Scanner scanner = new Scanner(System.in);\r\n        int number = scanner.nextInt();\r\n\r\n        if (number == 0) {\r\n            System.out.println(1);\r\n        } else {\r\n            int count = 0;\r\n\r\n            while (number != 0) {\r\n                number = number / 10;\r\n                count++;\r\n            }\r\n\r\n            System.out.println(count);\r\n        }\r\n\r\n        scanner.close();\r\n    }\r\n}",
+        "solutionPublished": true,
+        "githubUrl": "https://github.com/ram1813331306-cyber/javawithamit/blob/main/solutions/Day18/Day18q2.java"
       }
     ]
   },
   "19": {
-    "solvedProblems": 0,
+    "solvedProblems": 2,
     "problems": [
       {
         "number": 37,
@@ -2305,7 +2329,10 @@
         "problemId": "JAVA100-D019-P01",
         "day": 19,
         "role": "",
-        "learned": "Learning objectives: remainder; integer division; while loop; digit extraction; number reversal; overflow detection"
+        "learned": "Learning objectives: remainder; integer division; while loop; digit extraction; number reversal; overflow detection",
+        "sourceCode": "package solutions.Day19;\r\n\r\nimport java.util.Scanner;\r\n\r\npublic class Day19q1 {\r\n    public static void main(String[] args) {\r\n\r\n        Scanner sc = new Scanner(System.in);\r\n        int n = sc.nextInt();\r\n\r\n        long reverse = 0;\r\n\r\n        int temp = n;\r\n        \r\n        while (temp != 0) {\r\n\r\n            int lastDigit = temp%10; \r\n            reverse = reverse*10 + lastDigit;\r\n            temp/=10;    \r\n        }\r\n        \r\n        if(reverse > Integer.MAX_VALUE || reverse < Integer.MIN_VALUE){\r\n            System.out.println(\"OVERFLOW\");\r\n        }\r\n        else{\r\n            System.out.println(reverse);\r\n        }\r\n        \r\n        sc.close();\r\n    }\r\n    \r\n}\r\n",
+        "solutionPublished": true,
+        "githubUrl": "https://github.com/ram1813331306-cyber/javawithamit/blob/main/solutions/Day19/Day19q1.java"
       },
       {
         "number": 38,
@@ -2361,12 +2388,15 @@
         "problemId": "JAVA100-D019-P02",
         "day": 19,
         "role": "",
-        "learned": "Learning objectives: remainder; integer division; while loop; digit extraction; number reversal; palindrome; preserving original input"
+        "learned": "Learning objectives: remainder; integer division; while loop; digit extraction; number reversal; palindrome; preserving original input",
+        "sourceCode": "package solutions.Day19;\r\n        \r\nimport java.util.Scanner;\r\n        \r\n    public class Day19q2 {\r\n        public static void main(String[] args) {\r\n        \r\n            Scanner sc = new Scanner(System.in);\r\n            int n = sc.nextInt();\r\n        \r\n            int reverse = 0;\r\n        \r\n            int temp = n;\r\n                \r\n            while (temp != 0) {\r\n        \r\n            int lastDigit = temp%10; \r\n            reverse = reverse*10 + lastDigit;\r\n            temp/=10; \r\n            \r\n                }\r\n        \r\n                if(reverse==n){\r\n                    System.out.println(\"YES\");\r\n                }\r\n                else{\r\n                    System.out.println(\"NO\");\r\n                }\r\n                \r\n                sc.close();\r\n            }\r\n            \r\n        }\r\n        \r\n\r\n",
+        "solutionPublished": true,
+        "githubUrl": "https://github.com/ram1813331306-cyber/javawithamit/blob/main/solutions/Day19/Day19q2.java"
       }
     ]
   },
   "20": {
-    "solvedProblems": 0,
+    "solvedProblems": 2,
     "problems": [
       {
         "number": 39,
@@ -2421,7 +2451,10 @@
         ],
         "problemId": "JAVA100-D020-P01",
         "day": 20,
-        "role": ""
+        "role": "",
+        "sourceCode": "package solutions.Day20;\r\n\r\nimport java.util.Scanner;\r\n\r\npublic class Day20q1 {\r\n    public static void main(String[] args) {\r\n        Scanner sc = new Scanner(System.in);\r\n\r\n        int number = sc.nextInt();\r\n        int sum = 0;\r\n\r\n        while (number > 0) {\r\n            int digit = number % 10;\r\n            sum = sum + digit;\r\n            number = number / 10;\r\n        }\r\n\r\n        System.out.println(sum);\r\n        sc.close();\r\n    }\r\n}\r\n        \r\n    ",
+        "solutionPublished": true,
+        "githubUrl": "https://github.com/ram1813331306-cyber/javawithamit/blob/main/solutions/Day20/Day20q1.java"
       },
       {
         "number": 40,
@@ -2476,7 +2509,92 @@
         ],
         "problemId": "JAVA100-D020-P02",
         "day": 20,
-        "role": ""
+        "role": "",
+        "sourceCode": "package solutions.Day20;\r\n\r\nimport java.util.Scanner;\r\n\r\npublic class Day20q2 {\r\n    public static void main(String[] args) {\r\n        Scanner sc = new Scanner(System.in);\r\n\r\n        int number = sc.nextInt();\r\n\r\n        while (number >= 10) {\r\n            int sum = 0;\r\n            int remaining = number;\r\n\r\n            while (remaining > 0) {\r\n                int digit = remaining % 10;\r\n                sum = sum + digit;\r\n                remaining = remaining / 10;\r\n            }\r\n\r\n            number = sum;\r\n        }\r\n\r\n        System.out.println(number);\r\n        \r\n        sc.close();\r\n    }\r\n}\r\n\r\n    \r\n\r\n",
+        "solutionPublished": true,
+        "githubUrl": "https://github.com/ram1813331306-cyber/javawithamit/blob/main/solutions/Day20/Day20q2.java"
+      }
+    ]
+  },
+  "21": {
+    "solvedProblems": 2,
+    "problems": [
+      {
+        "number": 41,
+        "title": "",
+        "statement": "",
+        "approach": "",
+        "sourceCode": "package solutions.Day21;\r\n\r\nimport java.util.Scanner;\r\n\r\npublic class Day21q1 {\r\n    public static void main(String[] args) {\r\n\r\n        Scanner sc = new Scanner(System.in);\r\n        int number = sc.nextInt();\r\n        \r\n        boolean isPrime = true;\r\n        \r\n        int i = 2;\r\n        while (i <= Math.sqrt(number)) {\r\n            if(number % i == 0){\r\n                isPrime = false;\r\n                break;\r\n            }\r\n            i++;\r\n        }\r\n        if(number == 1){\r\n            isPrime = false;\r\n        }\r\n        if (isPrime) {\r\n            System.out.println(\"PRIME\");\r\n        }\r\n        else{\r\n            System.out.println(\"NOT PRIME\");\r\n        }\r\n\r\n        sc.close();\r\n    }\r\n    \r\n}\r\n",
+        "input": "",
+        "output": "",
+        "difficulty": "",
+        "timeComplexity": "",
+        "spaceComplexity": "",
+        "learned": "",
+        "topic": "",
+        "githubUrl": "https://github.com/ram1813331306-cyber/javawithamit/blob/main/solutions/Day21/Day21q1.java",
+        "linkedinUrl": "",
+        "officialUrl": "",
+        "solutionPublished": true
+      },
+      {
+        "number": 42,
+        "title": "",
+        "statement": "",
+        "approach": "",
+        "sourceCode": "package solutions.Day21;\r\n\r\nimport java.util.Scanner;\r\n\r\npublic class Day21q2 {\r\n    public static void main(String[] args) {\r\n\r\n        Scanner scanner = new Scanner(System.in);\r\n        int number = scanner.nextInt();\r\n        scanner.close();\r\n\r\n        if (number <= 1){\r\n            System.out.println(\"NOT PRIME\");\r\n            return ;\r\n        }\r\n        int divisor= 2;\r\n\r\n        while (divisor <= number / divisor) {\r\n\r\n            if (number % divisor == 0){\r\n                int factor = number / divisor;\r\n                System.out.println(\"COMPOSITE\\\\n\" + divisor + \" \" + factor );\r\n                return;  \r\n            }\r\n            divisor++;\r\n        }\r\n        \r\n        System.out.println(\"PRIME\");\r\n            \r\n    }\r\n        \r\n    }\r\n    \r\n",
+        "input": "",
+        "output": "",
+        "difficulty": "",
+        "timeComplexity": "",
+        "spaceComplexity": "",
+        "learned": "",
+        "topic": "",
+        "githubUrl": "https://github.com/ram1813331306-cyber/javawithamit/blob/main/solutions/Day21/Day21q2.java",
+        "linkedinUrl": "",
+        "officialUrl": "",
+        "solutionPublished": true
+      }
+    ]
+  },
+  "22": {
+    "solvedProblems": 2,
+    "problems": [
+      {
+        "number": 43,
+        "title": "",
+        "statement": "",
+        "approach": "",
+        "sourceCode": "package solutions.Day22;\r\n\r\nimport java.util.Scanner;\r\n\r\npublic class Day22q1 {\r\n    public static void main(String[] args) {\r\n        Scanner scanner = new Scanner(System.in);\r\n        int number = scanner.nextInt();\r\n\r\n        boolean firstPrinted = false;\r\n        int divisor = 1;\r\n\r\n        while (divisor <= number / divisor) {\r\n            if (number % divisor == 0) {\r\n                if (firstPrinted) {\r\n                    System.out.print(\" \");\r\n                }\r\n                System.out.print(divisor);\r\n                firstPrinted = true;\r\n            }\r\n            divisor++;\r\n        }\r\n\r\n        divisor--;\r\n        while (divisor >= 1) {\r\n            if (number % divisor == 0) {\r\n                int pairedDivisor = number / divisor;\r\n                if (pairedDivisor != divisor) {\r\n                    if (firstPrinted) {\r\n                        System.out.print(\" \");\r\n                    }\r\n                    System.out.print(pairedDivisor);\r\n                    firstPrinted = true;\r\n                }\r\n            }\r\n            divisor--;\r\n        }\r\n\r\n        System.out.println();\r\n\r\n        scanner.close();\r\n    }\r\n}",
+        "input": "",
+        "output": "",
+        "difficulty": "",
+        "timeComplexity": "",
+        "spaceComplexity": "",
+        "learned": "",
+        "topic": "",
+        "githubUrl": "https://github.com/ram1813331306-cyber/javawithamit/blob/main/solutions/Day22/Day22q1.java",
+        "linkedinUrl": "",
+        "officialUrl": "",
+        "solutionPublished": true
+      },
+      {
+        "number": 44,
+        "title": "",
+        "statement": "",
+        "approach": "",
+        "sourceCode": "package solutions.Day22;\r\nimport java.util.Scanner;\r\n\r\npublic class Day22q2 {\r\n    public static void main(String[] args) {\r\n        Scanner scanner = new Scanner(System.in);\r\n        int number = scanner.nextInt();\r\n\r\n        long divisorCount = 0;\r\n        int divisor = 1;\r\n\r\n        while (divisor <= number / divisor) {\r\n            if (number % divisor == 0) {\r\n                int pairedDivisor = number / divisor;\r\n\r\n                if (pairedDivisor == divisor) {\r\n                    divisorCount++;\r\n                } else {\r\n                    divisorCount += 2;\r\n                }\r\n            }\r\n            divisor++;\r\n        }\r\n\r\n        System.out.println(divisorCount);\r\n        scanner.close();\r\n    }\r\n}",
+        "input": "",
+        "output": "",
+        "difficulty": "",
+        "timeComplexity": "",
+        "spaceComplexity": "",
+        "learned": "",
+        "topic": "",
+        "githubUrl": "https://github.com/ram1813331306-cyber/javawithamit/blob/main/solutions/Day22/Day22q2.java",
+        "linkedinUrl": "",
+        "officialUrl": "",
+        "solutionPublished": true
       }
     ]
   }
